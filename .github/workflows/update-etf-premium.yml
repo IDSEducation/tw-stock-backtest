@@ -1,0 +1,38 @@
+name: Refresh ETF premium data
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Taiwan weekdays 08:45–14:45, every 15 minutes. Off-hours keep the final official snapshot.
+    - cron: "*/15 0-6 * * 1-5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-etf-premium
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download official TWSE ETF iNAV snapshot
+        run: python update_etf_premium.py
+      - name: Commit changed snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/etf-premium.json
+          if git diff --cached --quiet; then
+            echo "ETF premium snapshot has not changed."
+          else
+            git commit -m "Refresh ETF premium snapshot"
+            git fetch origin main
+            git rebase -X theirs origin/main
+            git push
+          fi
