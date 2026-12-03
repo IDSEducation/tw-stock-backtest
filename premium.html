@@ -11,7 +11,7 @@
   </style>
 </head>
 <body><main class="shell">
-  <header class="top"><div class="brand"><div class="mark">↗</div>巧虎投資實驗室 <span class="badge">v2.1.5</span></div><nav class="nav"><a href="./">單筆投入</a><a href="dca.html">定期定額</a><a href="etf.html">ETF一覽</a><a href="compare.html">比較回測</a><a href="period-performance.html">月年績效</a><a class="active" href="premium.html">買進前檢測</a></nav></header>
+  <header class="top"><div class="brand"><div class="mark">↗</div>巧虎投資實驗室 <span class="badge">v2.1.6</span></div><nav class="nav"><a href="./">單筆投入</a><a href="dca.html">定期定額</a><a href="etf.html">ETF一覽</a><a href="compare.html">比較回測</a><a href="period-performance.html">月年績效</a><a class="active" href="premium.html">買進前檢測</a></nav></header>
   <section class="hero"><div class="eyebrow">ETF PRE-BUY CHECK</div><h1>ETF買進前折溢價檢測</h1><p>輸入ETF代號與預計買價，先用證交所公布的市價、即時估計淨值及折溢價做檢查，再決定是否下單。</p></section>
   <nav class="directory-links" aria-label="檢測模式"><a href="#liveCheck">盤中買進檢測</a><a href="#historyCheck">盤後成交檢討</a></nav>
   <div class="grid" id="liveCheck">
@@ -19,8 +19,8 @@
     <section><div id="error" class="error hidden"></div><div id="empty" class="card result empty"><h2>先檢查，再下單</h2><p>系統會顯示估計淨值、你的買價溢價、合理最高限價、預估多付金額及可買／等待結論。</p></div><div id="result" class="card result hidden" aria-live="polite"></div></section>
   </div>
   <section class="card rules" id="historyCheck" aria-labelledby="historyHeading">
-    <h2 id="historyHeading">盤後成交檢討</h2>
-    <p>選 ETF 代號和成交日，系統會帶入同日正式淨值供你確認。成交價請填券商實際成交價。淨值是基金每單位的資產淨額，收盤價是市場的收盤交易價格。</p>
+    <h2 id="historyHeading">盤後成交檢討與持有回測</h2>
+    <p>選代號和買入日，系統會查同日 ETF 淨值。填入期末日期、期末市價和期間配息，就能另外試算持有損益。</p><button id="historyExample" type="button">載入 00406A 跨月除息範例</button>
     <form id="historyForm">
       <div class="two">
         <div class="field"><label for="historyCode">ETF 代號</label><input id="historyCode" required maxlength="8" autocomplete="off" placeholder="例如 00406A"></div>
@@ -29,11 +29,26 @@
         <div class="field"><label id="historyNavLabel" for="historyNav">成交當日的每股淨值</label><input id="historyNav" type="text" placeholder="等待查詢" readonly></div>
         <div class="field"><label for="historyShares">成交股數（選填）</label><input id="historyShares" type="number" step="1" min="1" placeholder="60 張請填 60000"></div>
       </div>
+      <details id="manualNavDetails">
+        <summary>查無 ETF 淨值時，可手動補入</summary>
+        <div class="field"><label for="manualHistoryNav">自行核對的買入當日正式淨值</label><input id="manualHistoryNav" type="number" min="0.000001" step="any"></div>
+      </details>
+      <details id="holdingDetails">
+        <summary>試算持有期間與配息</summary>
+        <div class="two">
+          <div class="field"><label for="holdingEnd">期末日期（選填）</label><input id="holdingEnd" type="date"></div>
+          <div class="field"><label for="holdingPrice">期末市價（選填）</label><input id="holdingPrice" type="number" min="0.000001" step="any"></div>
+        </div>
+        <div id="holdingDividends"></div>
+        <button id="addHoldingDividend" type="button">新增一筆現金配息</button>
+        <p class="fine">以原股數持有至期末，現金股利依除息日計入應收金額。請填入期間內全部現金配息。尚未納入稅費、股利再投入、股票股利及分割。</p>
+      </details>
       <p id="historyStatus" role="status">請輸入 ETF 代號與成交日期。</p><a id="historySource" class="hidden" target="_blank" rel="noopener noreferrer">查看淨值來源</a>
-      <button id="historyConfirm" class="run" type="submit" disabled>確認淨值並計算</button>
-      <p id="historyResult" aria-live="polite"></p>
+      <button id="historyConfirm" class="run" type="submit">計算折溢價與持有損益</button>
+      <p id="historyResult" aria-live="polite" style="white-space:pre-line"></p>
     </form>
     <div class="directory-links">
+      <a id="exampleDividendSource" class="hidden" href="https://wwwc.twse.com.tw/zh/ETFortune/announcement?company=A00026&amp;date=20261130&amp;fund=00406A&amp;seq=1&amp;type=distribution" target="_blank" rel="noopener">範例配息公告</a>
       <a href="https://mops.twse.com.tw/mops/web/t78sb35" target="_blank" rel="noopener">公開資訊觀測站｜基金每日淨值</a>
       <a href="#directoryHeading">搜尋投信官網</a>
     </div>
@@ -76,7 +91,7 @@ function resetHistoryLookup(){
   clearTimeout(historyTimer);
   confirmedNav=null;
   $("historyNav").value="";
-  $("historyConfirm").disabled=true;
+  $("manualHistoryNav").value="";
   $("historySource").classList.add("hidden");
   const date=$("tradeDate").value;
   const code=$("historyCode").value.trim().toUpperCase();
@@ -90,22 +105,23 @@ function resetHistoryLookup(){
 }
 async function lookupHistoryNav(code,date,request){
   try{
+    const backup=code==="00406A"&&date==="2026-11-30";
     const response=await fetch("data/etf-nav/"+encodeURIComponent(date)+".json",{cache:"no-cache"});
-    if(response.status===404) throw new Error("待公布或歷史資料尚未收錄。");
-    if(!response.ok) throw new Error("資料暫時無法載入。");
-    const data=await response.json();
-    const row=data.date===date ? data.nav[code] : null;
+    if(!response.ok&&response.status!==404) throw new Error("資料暫時無法載入。");
+    const data=response.ok?await response.json():null;
+    const row=(data?.date===date ? data.nav[code] : null)??(backup?["7.02","moneydj"]:null);
     const nav=Number(Array.isArray(row)?row[0]:row);
     if(!(Number.isFinite(nav)&&nav>0)) throw new Error("該檔 ETF 的同日資料尚未收錄。");
     if(request!==historyRequest) return;
     const fromCtbc=Array.isArray(row)&&row[1]==="ctbc";
     confirmedNav={code,date,nav};
     $("historyNav").value=String(nav);
-    $("historySource").href=fromCtbc?ctbcSource:sitcaSource;
-    $("historySource").textContent=fromCtbc?"來源：中國信託投信":"來源：證期局基金每日淨值／投信投顧公會";
+    const fromMoneyDJ=Array.isArray(row)&&row[1]==="moneydj";
+    $("historySource").href=fromMoneyDJ?"https://www.moneydj.com/etf/x/basic/basic0003.xdjhtm?etfid=00406A.TW":fromCtbc?ctbcSource:sitcaSource;
+    $("historySource").textContent=fromMoneyDJ?"歷史淨值來源：MoneyDJ":fromCtbc?"來源：中國信託投信":"來源：證期局基金每日淨值／投信投顧公會";
     $("historySource").classList.remove("hidden");
-    $("historyStatus").textContent="已帶入同日正式淨值（新台幣）。請核對後按「確認淨值並計算」。";
-    $("historyConfirm").disabled=false;
+    $("historyStatus").textContent="已帶入同日基金淨值（新台幣）。請核對後開始計算。";
+
   }catch(error){
     if(request!==historyRequest) return;
     $("historyStatus").textContent=error.message+" 可使用下方官方查詢入口。";
@@ -114,24 +130,95 @@ async function lookupHistoryNav(code,date,request){
 $("tradeDate").addEventListener("input",resetHistoryLookup);
 $("historyCode").addEventListener("input",resetHistoryLookup);
 $("historyForm").addEventListener("input",()=>{$("historyResult").textContent="";});
+function addHoldingDividend(date="",amount=""){
+  const row=document.createElement("div");
+  row.className="two";
+  row.innerHTML='<label class="field">除息日<input type="date" data-dividend-date></label><label class="field">每股現金配息<input type="number" min="0.000001" step="any" data-dividend-amount></label>';
+  row.querySelector("[data-dividend-date]").value=date;
+  row.querySelector("[data-dividend-amount]").value=amount;
+  const remove=document.createElement("button");
+  remove.type="button";
+  remove.textContent="移除此筆";
+  remove.addEventListener("click",()=>{row.remove();$("historyResult").textContent="";});
+  row.append(remove);
+  $("holdingDividends").append(row);
+}
+$("addHoldingDividend").addEventListener("click",()=>addHoldingDividend());
+$("historyExample").addEventListener("click",()=>{
+  $("historyCode").value="00406A";
+  $("tradeDate").value="2026-11-30";
+  $("tradePrice").value="7.04";
+  $("historyShares").value="60000";
+  $("holdingEnd").value="2026-12-02";
+  $("holdingPrice").value="6.86";
+  $("holdingDividends").replaceChildren();
+  addHoldingDividend("2026-12-02","0.138");
+  $("holdingDetails").open=true;
+  $("exampleDividendSource").classList.remove("hidden");
+  $("historyResult").textContent="";
+  resetHistoryLookup();
+});
+function holdingReturns(buyDate,endDate,price,endPrice,shares,dividends){
+  const eligible=dividends.filter(event=>buyDate<event.date&&event.date<=endDate);
+  const cashPerShare=eligible.reduce((sum,event)=>sum+event.amount,0);
+  const priceChange=endPrice-price;
+  const totalChange=priceChange+cashPerShare;
+  return {eligible:eligible.length,cash:cashPerShare*shares,priceReturn:priceChange/price*100,
+    totalReturn:totalChange/price*100,profit:totalChange*shares,marketValue:endPrice*shares};
+}
 $("historyForm").addEventListener("submit",event=>{
   event.preventDefault();
   const result=$("historyResult");
+  result.classList.remove("stale");
+  const code=$("historyCode").value.trim().toUpperCase();
   const tradeDate=$("tradeDate").value;
   const price=Number($("tradePrice").value);
-  const code=$("historyCode").value.trim().toUpperCase();
-  const nav=confirmedNav?.code===code&&confirmedNav.date===tradeDate ? confirmedNav.nav : null;
   const shares=Number($("historyShares").value);
-  result.classList.remove("stale");
-  if(!tradeDate||!(price>0&&nav>0)){
-    result.textContent="請先取得同日正式淨值，並填寫你的成交價。";
-    result.classList.add("stale");
+  const autoNav=confirmedNav?.code===code&&confirmedNav.date===tradeDate ? confirmedNav.nav : null;
+  const manualNav=historyCodePattern.test(code)?Number($("manualHistoryNav").value):0;
+  const nav=autoNav||manualNav;
+  if(!/^\d{4,6}[A-Z]{0,2}$/.test(code)||!tradeDate||!(price>0)){
+    result.textContent="請先填妥代號、買入日期與每股成交價。";
     return;
   }
-  const premium=(price-nav)/nav*100;
-  const label=premium>0?"溢價":premium<0?"折價":"平價";
-  const difference=shares>0 ? "，成交總價比同日淨值"+(premium<0?"低 ":"高 ")+fmt(Math.abs(price-nav)*shares,2)+"（未計費用）" : "";
-  result.textContent=code+"｜"+tradeDate+"｜以同日正式淨值計算，"+label+" "+fmt(Math.abs(premium))+"%"+difference+"。此為盤後比較。";
+  const lines=[];
+  if(nav>0){
+    const premium=(price-nav)/nav*100;
+    const label=premium>0?"溢價":premium<0?"折價":"平價";
+    const difference=shares>0?"，成交總價與淨值相差 "+fmt(Math.abs(price-nav)*shares,2)+" 元":"";
+    lines.push(code+"｜"+tradeDate+" 買入日"+label+" "+fmt(Math.abs(premium))+"%"+difference+"（"+(autoNav?"同日盤後淨值":"自行核對的同日淨值")+"）");
+  }else if(historyCodePattern.test(code)){
+    lines.push("買入日：目前缺少同日 ETF 淨值，無法判斷當日折溢價。");
+  }else{
+    lines.push("買入日：個股使用市價計算持有損益。ETF 折溢價欄不適用。");
+  }
+  const endDate=$("holdingEnd").value;
+  const endPrice=Number($("holdingPrice").value);
+  if(endDate||endPrice){
+    if(!endDate||endDate<tradeDate||!(endPrice>0)){
+      lines.push("請填入期末市價，並選擇買入當日或之後的期末日期。");
+    }else{
+      const dividends=Array.from($("holdingDividends").children,row=>({
+        date:row.querySelector("[data-dividend-date]").value,
+        amount:Number(row.querySelector("[data-dividend-amount]").value)
+      })).filter(item=>item.date||item.amount);
+      if(dividends.some(item=>!item.date||!(item.amount>0))){
+        lines.push("每筆現金配息都需要除息日與每股金額。");
+      }else{
+        const performance=holdingReturns(tradeDate,endDate,price,endPrice,shares,dividends);
+        lines.push("期末 "+endDate+"｜價格報酬 "+fmt(performance.priceReturn)+"%");
+        if(shares>0) lines.push("期末市值 "+fmt(performance.marketValue,2)+" 元");
+        if(dividends.length){
+          const skipped=dividends.length-performance.eligible;
+          lines.push("計入 "+performance.eligible+" 筆配息"+(skipped?"，"+skipped+" 筆不在可領息區間":"")+(shares>0?"｜配息權利金額 "+fmt(performance.cash,2)+" 元":""));
+          lines.push("含所列配息報酬 "+fmt(performance.totalReturn)+"%"+(shares>0?"｜稅費前損益 "+fmt(performance.profit,2)+" 元":""));
+        }else{
+          lines.push("尚未輸入配息，僅列價格報酬。");
+        }
+      }
+    }
+  }
+  result.textContent=lines.join("\n");
 });
 function classify(premium,strict){if(premium<=0)return{tone:"green",label:"折價，可分批買",action:"價格低於估計淨值，可採限價分批；仍需確認大盤與ETF趨勢。"};if(premium<=.3)return{tone:"green",label:"價格合理，可分批",action:"溢價在0.30%內，可先買預定部位的25%，不要一次滿倉。"};if(premium<=.5&&!strict)return{tone:"amber",label:"小幅溢價，只能限價",action:"不要追目前市價；將委託價壓在合理最高限價以下。"};if(premium<=1)return{tone:"amber",label:"等待，不要追價",action:strict?"接近除息日採嚴格規則，溢價超過0.30%先等待除息後。":"溢價偏高，等待回到淨值附近或除息後再評估。"};return{tone:"red",label:"不可買，溢價過高",action:"取消追價；高溢價收斂會造成額外損失。"}}
 function issuerLink(row){
