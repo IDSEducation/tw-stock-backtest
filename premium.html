@@ -6,11 +6,12 @@
   <title>ETF買進前檢測｜巧虎投資實驗室</title>
   <style>
     :root{--ink:#14231f;--muted:#718079;--paper:#f4f7f4;--white:#fff;--line:#e1e9e3;--green:#18745d;--blue:#356d91;--amber:#a9680c;--red:#a93f36;--shadow:0 18px 48px #20362b12}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Inter,"Noto Sans TC","Microsoft JhengHei",sans-serif}button,input{font:inherit}.shell{max-width:1080px;margin:auto;padding:25px 22px 55px}.top{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:32px}.brand{display:flex;align-items:center;gap:11px;font-weight:800}.mark{width:38px;height:38px;border-radius:13px;background:var(--ink);color:#bfe3d3;display:grid;place-items:center}.badge{font-size:11px;color:#5d7469;border:1px solid #d7e3db;border-radius:999px;padding:5px 9px}.nav{display:flex;gap:7px;flex-wrap:wrap}.nav a{color:#50635a;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:12px}.nav a.active{background:var(--ink);color:#fff}.hero{max-width:760px;margin-bottom:22px}.eyebrow{font-size:12px;font-weight:850;letter-spacing:.12em;color:var(--green)}h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.04em;line-height:1.15;margin:9px 0}.hero p{color:#66736d;margin:0}.grid{display:grid;grid-template-columns:330px 1fr;gap:18px;align-items:start}.card{background:var(--white);border:1px solid var(--line);border-radius:19px;box-shadow:var(--shadow)}.form{padding:22px;position:sticky;top:15px}.field{margin-bottom:15px}.field label{display:block;font-size:12px;font-weight:750;color:#506158;margin-bottom:6px}.field input{width:100%;height:46px;border:1px solid #d8e2db;border-radius:10px;padding:0 12px;outline:0;background:#fcfdfc}.field input:focus{border-color:var(--green);box-shadow:0 0 0 3px #1e80651a}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.run{width:100%;border:0;border-radius:11px;background:var(--ink);color:#fff;padding:13px;font-weight:800;cursor:pointer}.hint,.fine{font-size:11px;color:#829089;line-height:1.6}.fine{margin:14px 0 0}.result{padding:24px}.empty{min-height:440px;display:flex;flex-direction:column;justify-content:center}.empty h2{margin:0 0 7px}.empty p{margin:0;color:var(--muted)}.hidden{display:none!important}.error{padding:14px;border-radius:11px;background:#fff1ef;color:var(--red);margin-bottom:12px}.headline{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}.stock{font-size:13px;color:var(--muted)}.stock strong{font-size:20px;color:var(--ink);margin-right:7px}.decision{font-size:28px;font-weight:900;letter-spacing:-.03em;margin:12px 0 4px}.decision.green{color:var(--green)}.decision.amber{color:var(--amber)}.decision.red{color:var(--red)}.light{padding:7px 11px;border-radius:999px;font-size:12px;font-weight:850;white-space:nowrap}.light.green{background:#e4f3ec;color:var(--green)}.light.amber{background:#fff0d6;color:var(--amber)}.light.red{background:#fae8e5;color:var(--red)}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:21px 0}.metric{border:1px solid #e8eee9;border-radius:13px;padding:14px}.metric label{display:block;color:var(--muted);font-size:11px}.metric strong{display:block;font-size:21px;margin-top:4px}.meter{height:12px;border-radius:999px;background:linear-gradient(90deg,#cdebdc 0 37.5%,#ffe1a9 37.5% 62.5%,#efb3ad 62.5%);position:relative;margin:24px 0 9px}.needle{position:absolute;width:3px;height:22px;background:var(--ink);top:-5px;border-radius:3px;transform:translateX(-50%)}.scale{display:flex;justify-content:space-between;font-size:10px;color:#829089}.advice{margin-top:20px;border-radius:13px;background:#eff5f1;padding:15px 17px}.advice strong{display:block;margin-bottom:5px}.advice p{margin:0;color:#5c6c64;font-size:13px}.breakdown{margin-top:15px;border-top:1px solid var(--line);padding-top:15px}.breakdown div{display:flex;justify-content:space-between;gap:16px;padding:6px 0;font-size:12px}.breakdown span{color:var(--muted)}.source{margin-top:18px;font-size:11px;color:#819089}.source a{color:var(--green)}.stale{color:var(--amber);font-weight:750}.rules{margin-top:18px;padding:19px 21px}.rules h2{font-size:16px;margin:0 0 11px}.rules ol{margin:0;padding-left:19px;color:#5e6e66;font-size:13px}.rules li{margin:5px 0}.footer{text-align:center;color:#96a09b;font-size:11px;margin-top:23px}@media(max-width:780px){.top{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.form{position:static}.metrics{grid-template-columns:1fr 1fr}}@media(max-width:480px){.shell{padding:16px 12px 40px}.two,.metrics{grid-template-columns:1fr}.result{padding:19px}.headline{flex-direction:column}.nav a{font-size:11px;padding:6px 8px}}
+    .run:disabled{opacity:.55;cursor:default}#historySource{display:inline-block;margin:0 0 12px;color:var(--green)}
     .field select{width:100%;font:inherit;border:1px solid #d8e2db;border-radius:10px;padding:10px;background:#fcfdfc;color:var(--ink)}fieldset[hidden]{display:none}fieldset{border:0;padding:0;margin:0;min-width:0}.directory-links{display:flex;flex-wrap:wrap;gap:10px 16px;margin:10px 0}.directory-links a,#directoryList a{color:var(--green)}#directoryList{max-height:420px;overflow:auto;padding-left:1.4rem}#directoryList li{padding:7px 0;border-bottom:1px solid var(--line)}#directoryList a{margin-left:.65rem}.field label,.source,.hint,.fine{font-size:14px}
   </style>
 </head>
 <body><main class="shell">
-  <header class="top"><div class="brand"><div class="mark">↗</div>巧虎投資實驗室 <span class="badge">v2.1.3</span></div><nav class="nav"><a href="./">單筆投入</a><a href="dca.html">定期定額</a><a href="etf.html">ETF一覽</a><a href="compare.html">比較回測</a><a href="period-performance.html">月年績效</a><a class="active" href="premium.html">買進前檢測</a></nav></header>
+  <header class="top"><div class="brand"><div class="mark">↗</div>巧虎投資實驗室 <span class="badge">v2.1.4</span></div><nav class="nav"><a href="./">單筆投入</a><a href="dca.html">定期定額</a><a href="etf.html">ETF一覽</a><a href="compare.html">比較回測</a><a href="period-performance.html">月年績效</a><a class="active" href="premium.html">買進前檢測</a></nav></header>
   <section class="hero"><div class="eyebrow">ETF PRE-BUY CHECK</div><h1>ETF買進前折溢價檢測</h1><p>輸入ETF代號與預計買價，先用證交所公布的市價、即時估計淨值及折溢價做檢查，再決定是否下單。</p></section>
   <nav class="directory-links" aria-label="檢測模式"><a href="#liveCheck">盤中買進檢測</a><a href="#historyCheck">盤後成交檢討</a></nav>
   <div class="grid" id="liveCheck">
@@ -19,15 +20,17 @@
   </div>
   <section class="card rules" id="historyCheck" aria-labelledby="historyHeading">
     <h2 id="historyHeading">盤後成交檢討</h2>
-    <p>只需填成交日期、每股成交價，以及投信公布的當日每股淨值。若想算整筆價差，再填股數。</p>
+    <p>選 ETF 代號和成交日，系統會帶入同日正式淨值供你確認。成交價請填券商實際成交價。淨值是基金每單位的資產淨額，收盤價是市場的收盤交易價格。</p>
     <form id="historyForm">
       <div class="two">
+        <div class="field"><label for="historyCode">ETF 代號</label><input id="historyCode" required maxlength="8" autocomplete="off" placeholder="例如 00406A"></div>
         <div class="field"><label for="tradeDate">成交日期</label><input id="tradeDate" type="date" required></div>
         <div class="field"><label for="tradePrice">每股成交價</label><input id="tradePrice" type="number" min="0.000001" step="any" placeholder="例如 7.25" required></div>
-        <div class="field"><label id="historyNavLabel" for="historyNav">成交當日的每股淨值</label><input id="historyNav" type="number" min="0.000001" step="any" placeholder="例如 7.18" required></div>
+        <div class="field"><label id="historyNavLabel" for="historyNav">成交當日的每股淨值</label><input id="historyNav" type="text" placeholder="等待查詢" readonly></div>
         <div class="field"><label for="historyShares">成交股數（選填）</label><input id="historyShares" type="number" step="1" min="1" placeholder="60 張請填 60000"></div>
       </div>
-      <button class="run" type="submit">計算成交折溢價</button>
+      <p id="historyStatus" role="status">請輸入 ETF 代號與成交日期。</p><a id="historySource" class="hidden" target="_blank" rel="noopener noreferrer">查看淨值來源</a>
+      <button id="historyConfirm" class="run" type="submit" disabled>確認淨值並計算</button>
       <p id="historyResult" aria-live="polite"></p>
     </form>
     <div class="directory-links">
@@ -62,29 +65,73 @@ function liveSnapshotStatus(row, now=new Date()){
   if(!Number.isFinite(age)||age<0||age>20) return "快照超過 20 分鐘或時間異常，請先查投信官網。";
   return "";
 }
-$("tradeDate").addEventListener("input",()=>{
-  const date=$("tradeDate").value;
-  $("historyNavLabel").textContent=date ? date+" 的每股淨值" : "成交當日的每股淨值";
+const historyCodePattern=/^00\d{2,4}[A-Z]{0,2}$/;
+const sitcaSource="https://data.gov.tw/dataset/11109";
+const ctbcSource="https://www.ctbcinvestments.com.tw/";
+let historyRequest=0;
+let historyTimer;
+let confirmedNav=null;
+function resetHistoryLookup(){
+  const request=++historyRequest;
+  clearTimeout(historyTimer);
+  confirmedNav=null;
   $("historyNav").value="";
-});
+  $("historyConfirm").disabled=true;
+  $("historySource").classList.add("hidden");
+  const date=$("tradeDate").value;
+  const code=$("historyCode").value.trim().toUpperCase();
+  $("historyNavLabel").textContent=date ? date+" 的每股淨值" : "成交當日的每股淨值";
+  if(!historyCodePattern.test(code)||!date){
+    $("historyStatus").textContent="請輸入 ETF 代號與成交日期。";
+    return;
+  }
+  $("historyStatus").textContent="正在查詢 "+code+" 的同日正式淨值…";
+  historyTimer=setTimeout(()=>lookupHistoryNav(code,date,request),250);
+}
+async function lookupHistoryNav(code,date,request){
+  try{
+    const response=await fetch("data/etf-nav/"+encodeURIComponent(date)+".json",{cache:"no-cache"});
+    if(response.status===404) throw new Error("待公布或歷史資料尚未收錄。");
+    if(!response.ok) throw new Error("資料暫時無法載入。");
+    const data=await response.json();
+    const row=data.date===date ? data.nav[code] : null;
+    const nav=Number(Array.isArray(row)?row[0]:row);
+    if(!(Number.isFinite(nav)&&nav>0)) throw new Error("該檔 ETF 的同日資料尚未收錄。");
+    if(request!==historyRequest) return;
+    const fromCtbc=Array.isArray(row)&&row[1]==="ctbc";
+    confirmedNav={code,date,nav};
+    $("historyNav").value=String(nav);
+    $("historySource").href=fromCtbc?ctbcSource:sitcaSource;
+    $("historySource").textContent=fromCtbc?"來源：中國信託投信":"來源：證期局基金每日淨值／投信投顧公會";
+    $("historySource").classList.remove("hidden");
+    $("historyStatus").textContent="已帶入同日正式淨值（新台幣）。請核對後按「確認淨值並計算」。";
+    $("historyConfirm").disabled=false;
+  }catch(error){
+    if(request!==historyRequest) return;
+    $("historyStatus").textContent=error.message+" 可使用下方官方查詢入口。";
+  }
+}
+$("tradeDate").addEventListener("input",resetHistoryLookup);
+$("historyCode").addEventListener("input",resetHistoryLookup);
 $("historyForm").addEventListener("input",()=>{$("historyResult").textContent="";});
 $("historyForm").addEventListener("submit",event=>{
   event.preventDefault();
   const result=$("historyResult");
   const tradeDate=$("tradeDate").value;
   const price=Number($("tradePrice").value);
-  const nav=Number($("historyNav").value);
+  const code=$("historyCode").value.trim().toUpperCase();
+  const nav=confirmedNav?.code===code&&confirmedNav.date===tradeDate ? confirmedNav.nav : null;
   const shares=Number($("historyShares").value);
   result.classList.remove("stale");
   if(!tradeDate||!(price>0&&nav>0)){
-    result.textContent="請填寫成交日期、成交價及當日淨值。";
+    result.textContent="請先取得同日正式淨值，並填寫你的成交價。";
     result.classList.add("stale");
     return;
   }
   const premium=(price-nav)/nav*100;
   const label=premium>0?"溢價":premium<0?"折價":"平價";
   const difference=shares>0 ? "，成交總價比同日淨值"+(premium<0?"低 ":"高 ")+fmt(Math.abs(price-nav)*shares,2)+"（未計費用）" : "";
-  result.textContent=tradeDate+"｜以手動輸入的正式淨值計算，"+label+" "+fmt(Math.abs(premium))+"%"+difference+"。此為盤後比較。";
+  result.textContent=code+"｜"+tradeDate+"｜以同日正式淨值計算，"+label+" "+fmt(Math.abs(premium))+"%"+difference+"。此為盤後比較。";
 });
 function classify(premium,strict){if(premium<=0)return{tone:"green",label:"折價，可分批買",action:"價格低於估計淨值，可採限價分批；仍需確認大盤與ETF趨勢。"};if(premium<=.3)return{tone:"green",label:"價格合理，可分批",action:"溢價在0.30%內，可先買預定部位的25%，不要一次滿倉。"};if(premium<=.5&&!strict)return{tone:"amber",label:"小幅溢價，只能限價",action:"不要追目前市價；將委託價壓在合理最高限價以下。"};if(premium<=1)return{tone:"amber",label:"等待，不要追價",action:strict?"接近除息日採嚴格規則，溢價超過0.30%先等待除息後。":"溢價偏高，等待回到淨值附近或除息後再評估。"};return{tone:"red",label:"不可買，溢價過高",action:"取消追價；高溢價收斂會造成額外損失。"}}
 function issuerLink(row){

@@ -1,0 +1,39 @@
+name: Archive official ETF NAV
+
+on:
+  push:
+    branches: [main]
+    paths: [update_etf_nav.py, .github/workflows/update-etf-nav.yml]
+  workflow_dispatch:
+  schedule:
+    - cron: '37 3,10,14 * * 1-6'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etf-nav-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python update_etf_nav.py
+      - name: Publish new daily values
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/etf-nav
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Archive official ETF daily NAV"
+          git pull --rebase origin main
+          git push
