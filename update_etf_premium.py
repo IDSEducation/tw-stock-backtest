@@ -81,6 +81,10 @@ def main() -> None:
         "count": len(rows),
         "items": rows,
     }
+    if OUT.exists() and json.loads(OUT.read_text(encoding="utf-8")).get("items") == rows:
+        print("Official ETF snapshot has not changed")
+        return
+
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Saved {len(rows)} ETF rows to {OUT}")

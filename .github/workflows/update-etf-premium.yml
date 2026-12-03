@@ -3,8 +3,10 @@ name: Refresh ETF premium data
 on:
   workflow_dispatch:
   schedule:
-    # Taiwan weekdays 08:45–14:45, every 15 minutes. Off-hours keep the final official snapshot.
-    - cron: "*/15 0-6 * * 1-5"
+    # Taiwan weekdays 09:00–13:55, every five minutes; then through 15:00.
+    - cron: "*/5 1-5 * * 1-5"
+    - cron: "0,15,30,45 6 * * 1-5"
+    - cron: "0 7 * * 1-5"
 
 permissions:
   contents: write
