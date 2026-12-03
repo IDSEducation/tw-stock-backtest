@@ -11,7 +11,7 @@
   </style>
 </head>
 <body><main class="shell">
-  <header class="top"><div class="brand"><div class="mark">↗</div>巧虎投資實驗室 <span class="badge">v2.1.8</span></div><nav class="nav"><a href="./">單筆投入</a><a href="dca.html">定期定額</a><a href="etf.html">ETF一覽</a><a href="compare.html">比較回測</a><a href="period-performance.html">月年績效</a><a class="active" href="premium.html">買進前檢測</a></nav></header>
+  <header class="top"><div class="brand"><div class="mark">↗</div>巧虎投資實驗室 <span class="badge">v2.1.9</span></div><nav class="nav"><a href="./">單筆投入</a><a href="dca.html">定期定額</a><a href="etf.html">ETF一覽</a><a href="compare.html">比較回測</a><a href="period-performance.html">月年績效</a><a class="active" href="premium.html">買進前檢測</a></nav></header>
   <section class="hero"><div class="eyebrow">ETF PRE-BUY CHECK</div><h1>ETF買進前折溢價檢測</h1><p>輸入ETF代號與預計買價，先用證交所公布的市價、即時估計淨值及折溢價做檢查，再決定是否下單。</p></section>
   <nav class="directory-links" aria-label="檢測模式"><a href="#liveCheck">盤中買進檢測</a><a href="#historyCheck">盤後成交檢討</a></nav>
   <div class="grid" id="liveCheck">
@@ -42,7 +42,7 @@
       <a href="#directoryHeading">搜尋投信官網</a>
     </div>
   </section>
-  <section class="card rules"><h2>系統判定規則</h2><ol><li>折價～溢價0.30%：可分批買進。</li><li>溢價0.30%～0.50%：只掛限價、少量測試。</li><li>溢價0.50%～1.00%：等待，不追價。</li><li>溢價超過1.00%：不可買；除息前一日與當日溢價超過0.30%也直接等待。</li><li>任何「可買」都只代表價格貼近淨值，不代表ETF未來一定上漲。</li></ol></section>
+  <section class="card rules"><h2>系統判定規則</h2><ol><li>盤中且同日快照在 10 分鐘內，才顯示建議限價。盤外、過舊或時間異常時，仍顯示快照價格判讀和下一步。</li><li>折價超過 1.00%：先查 iNAV、賣一價與成交量。</li><li>折價不超過 1.00% 至溢價 0.30%：可考慮限價分批。</li><li>溢價高於 0.30% 至 0.50%：用建議限價等待成交。高於 0.50% 至 1.00%：先等待。超過 1.00%：按目前價格不宜買進。</li><li>若已填除息日，除息前一日或當日溢價超過 0.30% 即先等待。</li></ol></section>
   <section class="card rules" aria-labelledby="directoryHeading">
     <h2 id="directoryHeading">ETF 投信官網與折溢價查詢</h2>
     <div class="directory-links">
@@ -60,14 +60,24 @@
 const $=id=>document.getElementById(id),fmt=(n,d=2)=>new Intl.NumberFormat("zh-TW",{minimumFractionDigits:d,maximumFractionDigits:d}).format(n);
 function tick(p){return p<50 ? 0.01 : 0.05}function floorTick(p){const t=tick(p);return Math.floor((p+1e-9)/t)*t}function parseStamp(row){if(!row.recordDate)return null;const d=row.recordDate,t=(row.recordTime||"00:00:00").split(":");return new Date(`${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6,8)}T${t[0]||"00"}:${t[1]||"00"}:${t[2]||"00"}+08:00`)}
 function liveSnapshotStatus(row, now=new Date()){
-  const stamp=parseStamp(row);
-  const age=stamp ? (now-stamp)/60000 : Infinity;
   const local=new Date(now.getTime()+8*3600000);
   const weekday=local.getUTCDay();
   const minutes=local.getUTCHours()*60+local.getUTCMinutes();
-  if(weekday===0||weekday===6||minutes<540||minutes>=810) return "目前為盤外時段，快照僅供參考。";
-  if(!Number.isFinite(age)||age<0||age>10) return "快照超過 10 分鐘或時間異常，請先查投信官網。";
-  return "";
+  const today=local.toISOString().slice(0,10).replaceAll("-","");
+  const date=String(row.recordDate||"");
+  const time=String(row.recordTime||"");
+  const stamp=parseStamp(row);
+  const age=stamp ? (now-stamp)/60000 : Infinity;
+  if(!/^\d{8}$/.test(date)||!/^\d{2}:\d{2}:\d{2}$/.test(time)||!Number.isFinite(age)||age<0){
+    return {label:"資料時間異常｜先核對官網",action:"請查證交所或投信官網，確認日期和 iNAV 時間後再下單。"};
+  }
+  if(weekday===0||weekday===6||minutes<540||minutes>=810){
+    return {label:"盤外｜下一交易時段再檢測",action:"本筆可用來回顧價格。下一次交易前，請用當時的 iNAV 和券商賣一價重新檢測。"};
+  }
+  if(date!==today||age>10){
+    return {label:"快照過舊｜先查最新 iNAV",action:"本筆不是當日最新可用報價。請開啟證交所或投信官網，搭配券商當下賣一價核對。"};
+  }
+  return null;
 }
 const historyCodePattern=/^00\d{2,4}[A-Z]{0,2}$/;
 const sitcaSource="https://data.gov.tw/dataset/11109";
@@ -147,7 +157,14 @@ $("historyForm").addEventListener("submit",event=>{
   }
   result.textContent=lines.join("\n");
 });
-function classify(premium,strict){if(premium<=0)return{tone:"green",label:"折價，可分批買",action:"價格低於估計淨值，可採限價分批；仍需確認大盤與ETF趨勢。"};if(premium<=.3)return{tone:"green",label:"價格合理，可分批",action:"溢價在0.30%內，可先買預定部位的25%，不要一次滿倉。"};if(premium<=.5&&!strict)return{tone:"amber",label:"小幅溢價，只能限價",action:"不要追目前市價；將委託價壓在合理最高限價以下。"};if(premium<=1)return{tone:"amber",label:"等待，不要追價",action:strict?"接近除息日採嚴格規則，溢價超過0.30%先等待除息後。":"溢價偏高，等待回到淨值附近或除息後再評估。"};return{tone:"red",label:"不可買，溢價過高",action:"取消追價；高溢價收斂會造成額外損失。"}}
+function classify(premium,strict){
+  const epsilon=1e-9;
+  if(premium < -1-epsilon) return {tone:"amber",label:"大幅折價",action:"先核對淨值、賣一價和成交量；確認後才考慮限價分批。"};
+  if(premium<=.3+epsilon) return {tone:"green",label:"價格貼近淨值",action:"可考慮在建議限價內分批；下單前請和券商賣一價核對。"};
+  if(premium>1+epsilon) return {tone:"red",label:"溢價過高",action:"按這個價格不宜買進。等溢價收斂後再檢測。"};
+  if(premium<=.5+epsilon&&!strict) return {tone:"amber",label:"小幅溢價",action:"若要買，請掛在建議限價或以下。"};
+  return {tone:"amber",label:strict?"除息期間溢價偏高":"溢價偏高",action:strict?"除息前一日或當日，建議等價格回到溢價 0.30% 以內，再用當日淨值重算。":"先等價格回到淨值附近，再重新檢測。"};
+}
 function issuerLink(row){
   try {
     const url=new URL(row.issuerUrl);
@@ -202,7 +219,7 @@ load().then(data=>{
 }).catch(()=>{
   $("directoryStatus").textContent="ETF 清單暫時無法載入，請使用上方查詢入口。";
 });
-function render(row,input,data){const nav=row.estimatedNav,price=input.price??row.marketPrice;if(!(nav>0&&price>0))throw new Error("目前缺少有效的淨值或市價，請查閱下方官網。");const premium=(price-nav)/nav*100,strict=input.days===0||input.days===1,status=liveSnapshotStatus(row),rule=status?{tone:"amber",label:"參考資料，暫不判定",action:status}:classify(premium,strict),maxPrice=floorTick(nav*1.003),overpay=Math.max(0,price-nav)*(input.lots||0)*1000,dividendValue=input.dividend&&input.lots&&(input.days===null||input.days>0)?input.dividend*input.lots*1000:null,needle=Math.max(0,Math.min(100,(premium+1)/2*100));
-$("result").innerHTML=`<div class="headline"><div><div class="stock"><strong>${row.code} ${row.name}</strong>證交所快照 ${row.recordDate||"—"} ${row.recordTime||""}（台灣時間）</div><div class="decision ${rule.tone}">${rule.label}</div><div class="hint ${status?"stale":""}">${status?"快照折溢價僅供比較":"請核對券商賣一價及 iNAV 時間"}</div></div><div class="light ${rule.tone}">${premium>=0?"溢價":"折價"} ${fmt(Math.abs(premium))}%</div></div><div class="metrics"><div class="metric"><label>你的買價</label><strong>${fmt(price)}</strong></div><div class="metric"><label>快照估計淨值 iNAV</label><strong>${fmt(nav)}</strong></div><div class="metric"><label>合理最高限價</label><strong>${status?"—":fmt(maxPrice)}</strong></div>${input.lots?`<div class="metric"><label>預計投入</label><strong>${fmt(price*input.lots*1000,0)}</strong></div><div class="metric"><label>相對淨值多付</label><strong>${fmt(overpay,0)}</strong></div>`:""}${dividendValue!==null?`<div class="metric"><label>試算配息（須符合領息資格）</label><strong>${fmt(dividendValue,0)}</strong></div>`:""}</div><div class="meter"><i class="needle" style="left:${needle}%"></i></div><div class="scale"><span>折價 -1%</span><span>合理 0～0.3%</span><span>警戒 +1%</span></div><div class="advice"><strong>系統建議</strong><p>${rule.action}${!status&&price>maxPrice?` 你的買價比建議上限高 ${fmt(price-maxPrice)} 元。`:""}</p></div><div class="breakdown"><div><span>同一筆快照的市價</span><b>${fmt(row.marketPrice)}</b></div><div><span>同一筆快照的官方折溢價</span><b>${row.officialPremiumPct===null?"—":fmt(row.officialPremiumPct)+"%"}</b></div><div><span>前一營業日淨值</span><b>${row.previousNav===null?"—":fmt(row.previousNav)}</b></div><div><span>配息設定</span><b>${distributionLabels[input.distribution]}</b></div>${input.exDate?`<div><span>除息日期</span><b>${input.exDate}${input.days===0?"（今日除息）":input.days<0?"（已除息）":""}</b></div>`:""}${input.paymentDate?`<div><span>配息入帳日</span><b>${input.paymentDate}</b></div>`:""}</div><div class="source">資料來源：<a href="${data.sourcePage}" target="_blank" rel="noopener">證交所ETF即時預估淨值</a>。<span id="issuerResult"></span></div>`;const issuer=issuerLink(row);if(issuer)$("issuerResult").replaceChildren(issuer);$("empty").classList.add("hidden");$("result").classList.remove("hidden")}
+function render(row,input,data){const nav=row.estimatedNav,price=input.price??row.marketPrice;if(!(nav>0&&price>0))throw new Error("目前缺少有效的淨值或市價，請查閱下方官網。");const premium=(price-nav)/nav*100,strict=input.days===0||input.days===1,status=liveSnapshotStatus(row),assessment=classify(premium,strict),rule=status?{tone:"amber",...status}:assessment,maxPrice=floorTick(nav*1.003),overpay=Math.max(0,price-nav)*(input.lots||0)*1000,dividendValue=input.dividend&&input.lots&&(input.days===null||input.days>0)?input.dividend*input.lots*1000:null,needle=Math.max(0,Math.min(100,(premium+1)/2*100));
+$("result").innerHTML=`<div class="headline"><div><div class="stock"><strong>${row.code} ${row.name}</strong>證交所快照 ${row.recordDate||"—"} ${row.recordTime||""}（台灣時間）</div><div class="decision ${rule.tone}">${rule.label}</div><div class="hint ${status?"stale":""}">${status?"快照價格判讀："+assessment.label:input.price?"按你輸入的價格判讀":"按快照成交價判讀，請再核對券商賣一價"}</div></div><div class="light ${rule.tone}">${premium>=0?"溢價":"折價"} ${fmt(Math.abs(premium))}%</div></div><div class="metrics"><div class="metric"><label>你的買價</label><strong>${fmt(price)}</strong></div><div class="metric"><label>快照估計淨值 iNAV</label><strong>${fmt(nav)}</strong></div><div class="metric"><label>建議最高限價</label><strong>${status?"待更新":fmt(maxPrice)}</strong></div>${input.lots?`<div class="metric"><label>預計投入</label><strong>${fmt(price*input.lots*1000,0)}</strong></div><div class="metric"><label>相對淨值多付</label><strong>${fmt(overpay,0)}</strong></div>`:""}${dividendValue!==null?`<div class="metric"><label>試算配息（須符合領息資格）</label><strong>${fmt(dividendValue,0)}</strong></div>`:""}</div><div class="meter"><i class="needle" style="left:${needle}%"></i></div><div class="scale"><span>折價 -1%</span><span>合理 0～0.3%</span><span>警戒 +1%</span></div><div class="advice"><strong>系統建議</strong><p>${rule.action}${!status&&price>maxPrice?` 你的買價比建議上限高 ${fmt(price-maxPrice)} 元。`:""}</p></div><div class="breakdown"><div><span>同一筆快照的市價</span><b>${fmt(row.marketPrice)}</b></div><div><span>同一筆快照的官方折溢價</span><b>${row.officialPremiumPct===null?"—":fmt(row.officialPremiumPct)+"%"}</b></div><div><span>前一營業日淨值</span><b>${row.previousNav===null?"—":fmt(row.previousNav)}</b></div><div><span>配息設定</span><b>${distributionLabels[input.distribution]}</b></div>${input.exDate?`<div><span>除息日期</span><b>${input.exDate}${input.days===0?"（今日除息）":input.days<0?"（已除息）":""}</b></div>`:""}${input.paymentDate?`<div><span>配息入帳日</span><b>${input.paymentDate}</b></div>`:""}</div><div class="source">資料來源：<a href="${data.sourcePage}" target="_blank" rel="noopener">證交所ETF即時預估淨值</a>。<span id="issuerResult"></span></div>`;const issuer=issuerLink(row);if(issuer)$("issuerResult").replaceChildren(issuer);$("empty").classList.add("hidden");$("result").classList.remove("hidden")}
 $("form").addEventListener("submit",async e=>{e.preventDefault();$("result").classList.add("hidden");$("empty").classList.remove("hidden");$("error").classList.add("hidden");try{const code=$("code").value.trim().toUpperCase(),price=Number($("buyPrice").value)||null,lots=Number($("lots").value)||null,distribution=$("distribution").value,paying=isPaying(distribution),dividend=paying?Number($("dividend").value)||null:null,exDate=paying?$("exDate").value:"",paymentDate=paying?$("paymentDate").value:"",days=daysUntilExDate(exDate);if(exDate&&paymentDate&&paymentDate<exDate)throw new Error("配息入帳日不得早於除息日期。");if(!/^\d{4,6}[A-Z]{0,2}$/.test(code))throw new Error("請輸入正確ETF代號。");const data=await load(),row=data.items.find(x=>x.code===code);if(!row)throw new Error(`本次官方快照找不到 ${code}，請用下方證交所入口查詢。`);render(row,{price,lots,distribution,dividend,days,exDate,paymentDate},data)}catch(err){$("error").textContent=err.message;$("error").classList.remove("hidden")}});
 </script></body></html>
