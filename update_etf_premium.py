@@ -46,13 +46,14 @@ def main() -> None:
 
     rows = []
     for block in payload.get("a1", []):
-        for row in block.get("msgArray", []):
+        issuer_url = str(block.get("refURL") or "").strip()
+        for row in block.get("msgArray") or []:
             code = str(row.get("a") or "").strip()
             market = number(row.get("e"))
             nav = number(row.get("f"))
-            if not code or market is None or nav is None or nav <= 0:
+            if not code:
                 continue
-            computed = (market - nav) / nav * 100
+            computed = (market - nav) / nav * 100 if market is not None and nav and nav > 0 else None
             rows.append(
                 {
                     "code": code,
@@ -60,7 +61,8 @@ def main() -> None:
                     "marketPrice": market,
                     "estimatedNav": nav,
                     "officialPremiumPct": number(row.get("g")),
-                    "premiumPct": round(computed, 4),
+                    "premiumPct": round(computed, 4) if computed is not None else None,
+                    "issuerUrl": issuer_url,
                     "previousNav": number(row.get("h")),
                     "recordDate": str(row.get("i") or ""),
                     "recordTime": str(row.get("j") or ""),
@@ -68,7 +70,7 @@ def main() -> None:
                 }
             )
 
-    if not rows:
+    if not any(row["premiumPct"] is not None for row in rows):
         raise RuntimeError("TWSE returned no usable ETF rows")
 
     rows.sort(key=lambda item: item["code"])
