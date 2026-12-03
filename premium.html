@@ -10,7 +10,7 @@
   </style>
 </head>
 <body><main class="shell">
-  <header class="top"><div class="brand"><div class="mark">↗</div>巧虎投資實驗室 <span class="badge">v2.1.2</span></div><nav class="nav"><a href="./">單筆投入</a><a href="dca.html">定期定額</a><a href="etf.html">ETF一覽</a><a href="compare.html">比較回測</a><a href="period-performance.html">月年績效</a><a class="active" href="premium.html">買進前檢測</a></nav></header>
+  <header class="top"><div class="brand"><div class="mark">↗</div>巧虎投資實驗室 <span class="badge">v2.1.3</span></div><nav class="nav"><a href="./">單筆投入</a><a href="dca.html">定期定額</a><a href="etf.html">ETF一覽</a><a href="compare.html">比較回測</a><a href="period-performance.html">月年績效</a><a class="active" href="premium.html">買進前檢測</a></nav></header>
   <section class="hero"><div class="eyebrow">ETF PRE-BUY CHECK</div><h1>ETF買進前折溢價檢測</h1><p>輸入ETF代號與預計買價，先用證交所公布的市價、即時估計淨值及折溢價做檢查，再決定是否下單。</p></section>
   <nav class="directory-links" aria-label="檢測模式"><a href="#liveCheck">盤中買進檢測</a><a href="#historyCheck">盤後成交檢討</a></nav>
   <div class="grid" id="liveCheck">
@@ -19,15 +19,13 @@
   </div>
   <section class="card rules" id="historyCheck" aria-labelledby="historyHeading">
     <h2 id="historyHeading">盤後成交檢討</h2>
-    <p>手動填入成交日與同日正式淨值。請從投信官網或公開資訊觀測站核對日期和幣別。</p>
+    <p>只需填成交日期、每股成交價，以及投信公布的當日每股淨值。若想算整筆價差，再填股數。</p>
     <form id="historyForm">
       <div class="two">
-        <div class="field"><label for="historyCode">ETF 代號</label><input id="historyCode" required maxlength="8" placeholder="例如 00406A"></div>
-        <div class="field"><label for="historyShares">成交股數（選填）</label><input id="historyShares" type="number" step="1" min="1" placeholder="例如 60000"></div>
         <div class="field"><label for="tradeDate">成交日期</label><input id="tradeDate" type="date" required></div>
-        <div class="field"><label for="navDate">正式淨值日期</label><input id="navDate" type="date" required></div>
-        <div class="field"><label for="tradePrice">每股成交價</label><input id="tradePrice" type="number" min="0.000001" step="any" required></div>
-        <div class="field"><label for="historyNav">每股正式淨值</label><input id="historyNav" type="number" min="0.000001" step="any" required></div>
+        <div class="field"><label for="tradePrice">每股成交價</label><input id="tradePrice" type="number" min="0.000001" step="any" placeholder="例如 7.25" required></div>
+        <div class="field"><label id="historyNavLabel" for="historyNav">成交當日的每股淨值</label><input id="historyNav" type="number" min="0.000001" step="any" placeholder="例如 7.18" required></div>
+        <div class="field"><label for="historyShares">成交股數（選填）</label><input id="historyShares" type="number" step="1" min="1" placeholder="60 張請填 60000"></div>
       </div>
       <button class="run" type="submit">計算成交折溢價</button>
       <p id="historyResult" aria-live="polite"></p>
@@ -64,30 +62,29 @@ function liveSnapshotStatus(row, now=new Date()){
   if(!Number.isFinite(age)||age<0||age>20) return "快照超過 20 分鐘或時間異常，請先查投信官網。";
   return "";
 }
+$("tradeDate").addEventListener("input",()=>{
+  const date=$("tradeDate").value;
+  $("historyNavLabel").textContent=date ? date+" 的每股淨值" : "成交當日的每股淨值";
+  $("historyNav").value="";
+});
+$("historyForm").addEventListener("input",()=>{$("historyResult").textContent="";});
 $("historyForm").addEventListener("submit",event=>{
   event.preventDefault();
   const result=$("historyResult");
-  const code=$("historyCode").value.trim().toUpperCase();
   const tradeDate=$("tradeDate").value;
-  const navDate=$("navDate").value;
   const price=Number($("tradePrice").value);
   const nav=Number($("historyNav").value);
   const shares=Number($("historyShares").value);
   result.classList.remove("stale");
-  if(!/^\d{4,6}[A-Z]{0,2}$/.test(code)||!tradeDate||!navDate||!(price>0&&nav>0)){
-    result.textContent="請確認 ETF 代號、日期、成交價及正式淨值。";
-    result.classList.add("stale");
-    return;
-  }
-  if(tradeDate!==navDate){
-    result.textContent="成交日與正式淨值日期不同，請填入成交當日的淨值。";
+  if(!tradeDate||!(price>0&&nav>0)){
+    result.textContent="請填寫成交日期、成交價及當日淨值。";
     result.classList.add("stale");
     return;
   }
   const premium=(price-nav)/nav*100;
   const label=premium>0?"溢價":premium<0?"折價":"平價";
   const difference=shares>0 ? "，成交總價比同日淨值"+(premium<0?"低 ":"高 ")+fmt(Math.abs(price-nav)*shares,2)+"（未計費用）" : "";
-  result.textContent=code+"｜"+tradeDate+"｜以手動輸入的正式淨值計算，"+label+" "+fmt(Math.abs(premium))+"%"+difference+"。此為盤後比較。";
+  result.textContent=tradeDate+"｜以手動輸入的正式淨值計算，"+label+" "+fmt(Math.abs(premium))+"%"+difference+"。此為盤後比較。";
 });
 function classify(premium,strict){if(premium<=0)return{tone:"green",label:"折價，可分批買",action:"價格低於估計淨值，可採限價分批；仍需確認大盤與ETF趨勢。"};if(premium<=.3)return{tone:"green",label:"價格合理，可分批",action:"溢價在0.30%內，可先買預定部位的25%，不要一次滿倉。"};if(premium<=.5&&!strict)return{tone:"amber",label:"小幅溢價，只能限價",action:"不要追目前市價；將委託價壓在合理最高限價以下。"};if(premium<=1)return{tone:"amber",label:"等待，不要追價",action:strict?"接近除息日採嚴格規則，溢價超過0.30%先等待除息後。":"溢價偏高，等待回到淨值附近或除息後再評估。"};return{tone:"red",label:"不可買，溢價過高",action:"取消追價；高溢價收斂會造成額外損失。"}}
 function issuerLink(row){
