@@ -1,7 +1,7 @@
 {
   "source": "https://mis.twse.com.tw/stock/data/all_etf.txt",
   "sourcePage": "https://mis.twse.com.tw/stock/etf_nav.jsp?ex=tse",
-  "fetchedAt": "2026-12-08T08:04:02.839Z",
+  "fetchedAt": "2026-12-08T11:46:32+00:00",
   "count": 374,
   "items": [
     {
@@ -14,20 +14,20 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 11.09,
       "recordDate": "20261208",
-      "recordTime": "16:01:50",
+      "recordTime": "16:59:50",
       "status": "1"
     },
     {
       "code": "00401A",
       "name": "主動摩根台灣鑫收",
       "marketPrice": 11.23,
-      "estimatedNav": 11.18,
-      "officialPremiumPct": 0.41,
-      "premiumPct": 0.4472,
+      "estimatedNav": 11.19,
+      "officialPremiumPct": 0.34,
+      "premiumPct": 0.3575,
       "issuerUrl": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/funds/inav/",
       "previousNav": 11.05,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "1"
     },
     {
@@ -40,7 +40,7 @@
       "issuerUrl": "https://etf.allianzgi.com.tw/instant-estimated",
       "previousNav": 8.39,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "16:59:45",
       "status": "3"
     },
     {
@@ -53,20 +53,20 @@
       "issuerUrl": "https://www.ezmoney.com.tw/ETF/Transaction/RiskDisclosure?actionName=Estimate",
       "previousNav": 7.94,
       "recordDate": "20261208",
-      "recordTime": "16:02:52",
+      "recordTime": "16:59:53",
       "status": "1"
     },
     {
       "code": "00404A",
       "name": "主動聯博動能50",
       "marketPrice": 7.82,
-      "estimatedNav": 7.8045,
-      "officialPremiumPct": 0.2,
-      "premiumPct": 0.1986,
+      "estimatedNav": 7.8063,
+      "officialPremiumPct": 0.18,
+      "premiumPct": 0.1755,
       "issuerUrl": "https://www.abfunds.com.tw/zh-tw/etfs/inav.html",
       "previousNav": 7.72,
       "recordDate": "20261208",
-      "recordTime": "16:03:07",
+      "recordTime": "16:59:37",
       "status": "1"
     },
     {
@@ -79,7 +79,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 6.41,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
@@ -105,7 +105,7 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 7.24,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "1"
     },
     {
@@ -118,7 +118,7 @@
       "issuerUrl": "https://www.fsitc.com.tw/ETFList.aspx#TabLinkdivEditTab1",
       "previousNav": 7.4,
       "recordDate": "20261208",
-      "recordTime": "16:03:23",
+      "recordTime": "17:01:00",
       "status": "1"
     },
     {
@@ -131,7 +131,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 6.91,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "4"
     },
     {
@@ -142,7 +142,7 @@
       "officialPremiumPct": 0.51,
       "premiumPct": 0.5107,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 9.59,
+      "previousNav": 9.79,
       "recordDate": "20261208",
       "recordTime": "13:59:59",
       "status": "1"
@@ -157,7 +157,7 @@
       "issuerUrl": "https://www.ezmoney.com.tw/ETF/Transaction/RiskDisclosure?actionName=Estimate",
       "previousNav": 8.85,
       "recordDate": "20261208",
-      "recordTime": "16:02:52",
+      "recordTime": "16:59:52",
       "status": "4"
     },
     {
@@ -183,7 +183,7 @@
       "issuerUrl": "https://www.esunam.com/ETF/trad-info",
       "previousNav": 9.26,
       "recordDate": "20261208",
-      "recordTime": "16:03:17",
+      "recordTime": "16:59:49",
       "status": "1"
     },
     {
@@ -209,7 +209,7 @@
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 7.86,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "1"
     },
     {
@@ -222,7 +222,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 8.51,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:49",
       "status": "1"
     },
     {
@@ -235,7 +235,7 @@
       "issuerUrl": "https://www.schroders.com/zh-tw/tw/individual/fund-centre/etf/?language=zh-tw&location=tw&channel=etf&clientId=schdr&clientVersion=v1&r=%2Ffund%2Fsearch%2Ffilter%2F&tabIndex=2&pageIndex=0&searchText=",
       "previousNav": 10.45,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:09:49",
       "status": "1"
     },
     {
@@ -248,33 +248,33 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 10.23,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "2"
     },
     {
       "code": "00421A",
       "name": "主動摩根日本鑫收",
       "marketPrice": 9.97,
-      "estimatedNav": 9.96,
-      "officialPremiumPct": 0.15,
-      "premiumPct": 0.1004,
+      "estimatedNav": 9.95,
+      "officialPremiumPct": 0.18,
+      "premiumPct": 0.201,
       "issuerUrl": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/funds/inav/",
       "previousNav": 9.97,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00422A",
       "name": "主動摩根歐洲鑫收",
       "marketPrice": 10.02,
-      "estimatedNav": 10.05,
-      "officialPremiumPct": -0.35,
-      "premiumPct": -0.2985,
+      "estimatedNav": 10.06,
+      "officialPremiumPct": -0.4,
+      "premiumPct": -0.3976,
       "issuerUrl": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/funds/inav/",
       "previousNav": 10.02,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -332,14 +332,14 @@
     {
       "code": "0052",
       "name": "富邦科技",
-      "marketPrice": 53,
+      "marketPrice": 53.0,
       "estimatedNav": 53.11,
       "officialPremiumPct": -0.21,
       "premiumPct": -0.2071,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 53.12,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
@@ -391,7 +391,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 271.42,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
@@ -404,7 +404,7 @@
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 22.27,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
@@ -436,12 +436,12 @@
     {
       "code": "006204",
       "name": "永豐臺灣加權",
-      "marketPrice": 196,
+      "marketPrice": 196.0,
       "estimatedNav": 196.22,
       "officialPremiumPct": -0.11,
       "premiumPct": -0.1121,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 195.81,
+      "previousNav": 196.22,
       "recordDate": "20261208",
       "recordTime": "13:59:58",
       "status": "1"
@@ -450,13 +450,13 @@
       "code": "006205",
       "name": "富邦上証",
       "marketPrice": 39.2,
-      "estimatedNav": 39.45,
-      "officialPremiumPct": -0.63,
-      "premiumPct": -0.6337,
+      "estimatedNav": 39.44,
+      "officialPremiumPct": -0.61,
+      "premiumPct": -0.6085,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 39.34,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
@@ -469,7 +469,7 @@
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 38.04,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
@@ -482,7 +482,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 29.48,
       "recordDate": "20261208",
-      "recordTime": "16:02:44",
+      "recordTime": "16:59:58",
       "status": "2"
     },
     {
@@ -495,7 +495,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 205.44,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
@@ -503,12 +503,12 @@
       "name": "富邦上証+R",
       "marketPrice": 7.98,
       "estimatedNav": 7.98,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 7.94,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
@@ -541,13 +541,13 @@
       "code": "00633L",
       "name": "富邦上証正2",
       "marketPrice": 38.35,
-      "estimatedNav": 38.16,
-      "officialPremiumPct": 0.5,
-      "premiumPct": 0.4979,
+      "estimatedNav": 38.11,
+      "officialPremiumPct": 0.63,
+      "premiumPct": 0.6298,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 38.43,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
@@ -560,33 +560,33 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 3.51,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
       "code": "00635U",
       "name": "期元大S&P黃金",
       "marketPrice": 38.62,
-      "estimatedNav": 38.72,
-      "officialPremiumPct": -0.26,
-      "premiumPct": -0.2583,
+      "estimatedNav": 38.63,
+      "officialPremiumPct": -0.03,
+      "premiumPct": -0.0259,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 38.48,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00636",
       "name": "國泰中國A50",
       "marketPrice": 25.01,
-      "estimatedNav": 25.12,
-      "officialPremiumPct": -0.44,
-      "premiumPct": -0.4379,
+      "estimatedNav": 25.11,
+      "officialPremiumPct": -0.4,
+      "premiumPct": -0.3982,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 25.18,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "2"
     },
     {
@@ -594,8 +594,8 @@
       "name": "國泰中國A50+U",
       "marketPrice": 7.62,
       "estimatedNav": 7.62,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 7.63,
       "recordDate": "20261208",
@@ -606,39 +606,39 @@
       "code": "00637L",
       "name": "元大滬深300正2",
       "marketPrice": 16.03,
-      "estimatedNav": 15.96,
-      "officialPremiumPct": 0.44,
-      "premiumPct": 0.4386,
+      "estimatedNav": 15.94,
+      "officialPremiumPct": 0.56,
+      "premiumPct": 0.5646,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 16.09,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
       "code": "00638R",
       "name": "元大滬深300反1",
       "marketPrice": 7.55,
-      "estimatedNav": 7.6,
-      "officialPremiumPct": -0.66,
-      "premiumPct": -0.6579,
+      "estimatedNav": 7.61,
+      "officialPremiumPct": -0.79,
+      "premiumPct": -0.7884,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 7.58,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
       "code": "00639",
       "name": "富邦深100",
       "marketPrice": 12.95,
-      "estimatedNav": 12.95,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "estimatedNav": 12.94,
+      "officialPremiumPct": 0.08,
+      "premiumPct": 0.0773,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 12.88,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
@@ -651,7 +651,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 96.48,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
@@ -664,33 +664,33 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 3.81,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
       "code": "00642U",
       "name": "期元大S&P石油",
       "marketPrice": 29.03,
-      "estimatedNav": 29.34,
-      "officialPremiumPct": -1.06,
-      "premiumPct": -1.0566,
+      "estimatedNav": 29.23,
+      "officialPremiumPct": -0.68,
+      "premiumPct": -0.6842,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 29.12,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00643",
       "name": "群益深証中小",
       "marketPrice": 15.24,
-      "estimatedNav": 15.34,
-      "officialPremiumPct": -0.65,
-      "premiumPct": -0.6519,
+      "estimatedNav": 15.33,
+      "officialPremiumPct": -0.59,
+      "premiumPct": -0.5871,
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 15.12,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
@@ -703,7 +703,7 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 3.04,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
@@ -716,7 +716,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 55.32,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
@@ -729,85 +729,85 @@
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 74.98,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00647L",
       "name": "元大S&P500正2",
       "marketPrice": 123.6,
-      "estimatedNav": 124.21,
-      "officialPremiumPct": -0.49,
-      "premiumPct": -0.4911,
+      "estimatedNav": 124.54,
+      "officialPremiumPct": -0.75,
+      "premiumPct": -0.7548,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 123.33,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00648R",
       "name": "元大S&P500反1",
       "marketPrice": 4.18,
-      "estimatedNav": 4.19,
-      "officialPremiumPct": -0.24,
-      "premiumPct": -0.2387,
+      "estimatedNav": 4.18,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 4.2,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00650L",
       "name": "復華香港正2",
       "marketPrice": 13.71,
-      "estimatedNav": 13.75,
-      "officialPremiumPct": -0.29,
-      "premiumPct": -0.2909,
+      "estimatedNav": 13.7,
+      "officialPremiumPct": 0.07,
+      "premiumPct": 0.073,
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 13.5,
       "recordDate": "20261208",
-      "recordTime": "16:02:44",
+      "recordTime": "16:59:58",
       "status": "2"
     },
     {
       "code": "00651R",
       "name": "復華香港反1",
       "marketPrice": 5.77,
-      "estimatedNav": 5.81,
-      "officialPremiumPct": -0.69,
-      "premiumPct": -0.6885,
+      "estimatedNav": 5.82,
+      "officialPremiumPct": -0.86,
+      "premiumPct": -0.8591,
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 5.87,
       "recordDate": "20261208",
-      "recordTime": "16:02:44",
+      "recordTime": "16:59:58",
       "status": "2"
     },
     {
       "code": "00652",
       "name": "富邦印度",
       "marketPrice": 37.99,
-      "estimatedNav": 38.14,
-      "officialPremiumPct": -0.39,
-      "premiumPct": -0.3933,
+      "estimatedNav": 38.13,
+      "officialPremiumPct": -0.37,
+      "premiumPct": -0.3672,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 37.98,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
       "code": "00653L",
       "name": "富邦印度正2",
       "marketPrice": 53.85,
-      "estimatedNav": 53.6,
-      "officialPremiumPct": 0.47,
-      "premiumPct": 0.4664,
+      "estimatedNav": 53.59,
+      "officialPremiumPct": 0.49,
+      "premiumPct": 0.4852,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 52.95,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
@@ -820,7 +820,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 6.36,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
@@ -833,7 +833,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 26.67,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "2"
     },
     {
@@ -846,7 +846,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 6.69,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "2"
     },
     {
@@ -859,7 +859,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 70.9,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "2"
     },
     {
@@ -879,39 +879,39 @@
       "code": "00660",
       "name": "元大歐洲50",
       "marketPrice": 45.49,
-      "estimatedNav": 45.63,
-      "officialPremiumPct": -0.31,
-      "premiumPct": -0.3068,
+      "estimatedNav": 45.69,
+      "officialPremiumPct": -0.44,
+      "premiumPct": -0.4377,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 45.29,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00661",
       "name": "元大日經225",
       "marketPrice": 77.45,
-      "estimatedNav": 77.96,
-      "officialPremiumPct": -0.65,
-      "premiumPct": -0.6542,
+      "estimatedNav": 77.95,
+      "officialPremiumPct": -0.64,
+      "premiumPct": -0.6414,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 77.46,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
       "code": "00662",
       "name": "富邦NASDAQ",
       "marketPrice": 22.49,
-      "estimatedNav": 22.35,
-      "officialPremiumPct": 0.63,
-      "premiumPct": 0.6264,
+      "estimatedNav": 22.37,
+      "officialPremiumPct": 0.54,
+      "premiumPct": 0.5364,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 22.37,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "3"
     },
     {
@@ -924,7 +924,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 69.06,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "1"
     },
     {
@@ -932,38 +932,38 @@
       "name": "國泰臺灣加權反1",
       "marketPrice": 1.8,
       "estimatedNav": 1.8,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 1.81,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "1"
     },
     {
       "code": "00665L",
       "name": "富邦恒生國企正2",
       "marketPrice": 7.63,
-      "estimatedNav": 7.65,
-      "officialPremiumPct": -0.26,
-      "premiumPct": -0.2614,
+      "estimatedNav": 7.62,
+      "officialPremiumPct": 0.13,
+      "premiumPct": 0.1312,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 7.53,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
       "code": "00666R",
       "name": "富邦恒生國企反1",
       "marketPrice": 10.01,
-      "estimatedNav": 10.09,
-      "officialPremiumPct": -0.79,
-      "premiumPct": -0.7929,
+      "estimatedNav": 10.11,
+      "officialPremiumPct": -0.99,
+      "premiumPct": -0.9891,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 10.17,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
@@ -976,7 +976,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 60.77,
       "recordDate": "20261208",
-      "recordTime": "16:01:34",
+      "recordTime": "16:59:50",
       "status": "3"
     },
     {
@@ -1002,20 +1002,20 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 5.58,
       "recordDate": "20261208",
-      "recordTime": "16:01:34",
+      "recordTime": "16:59:50",
       "status": "3"
     },
     {
       "code": "00670L",
       "name": "富邦NASDAQ正2",
-      "marketPrice": 156,
-      "estimatedNav": 156.15,
-      "officialPremiumPct": -0.1,
-      "premiumPct": -0.0961,
+      "marketPrice": 156.0,
+      "estimatedNav": 156.58,
+      "officialPremiumPct": -0.37,
+      "premiumPct": -0.3704,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 153.71,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "3"
     },
     {
@@ -1023,38 +1023,38 @@
       "name": "富邦NASDAQ反1",
       "marketPrice": 2.66,
       "estimatedNav": 2.66,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 2.68,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "3"
     },
     {
       "code": "00673R",
       "name": "期元大S&P原油反1",
       "marketPrice": 11.44,
-      "estimatedNav": 11.35,
-      "officialPremiumPct": 0.79,
-      "premiumPct": 0.793,
+      "estimatedNav": 11.39,
+      "officialPremiumPct": 0.44,
+      "premiumPct": 0.439,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 11.44,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00674R",
       "name": "期元大S&P黃金反1",
       "marketPrice": 32.46,
-      "estimatedNav": 32.31,
-      "officialPremiumPct": 0.46,
-      "premiumPct": 0.4643,
+      "estimatedNav": 32.39,
+      "officialPremiumPct": 0.22,
+      "premiumPct": 0.2161,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 32.52,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -1067,7 +1067,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 207.2,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
@@ -1080,7 +1080,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 6.2,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
@@ -1093,91 +1093,91 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 48.77,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00679B",
       "name": "元大美債20年",
       "marketPrice": 26.37,
-      "estimatedNav": 26.3197,
-      "officialPremiumPct": 0.19,
-      "premiumPct": 0.1911,
+      "estimatedNav": 26.3229,
+      "officialPremiumPct": 0.18,
+      "premiumPct": 0.1789,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 26.3484,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00680L",
       "name": "元大美債20正2",
       "marketPrice": 6.26,
-      "estimatedNav": 6.242,
-      "officialPremiumPct": 0.29,
-      "premiumPct": 0.2884,
+      "estimatedNav": 6.2384,
+      "officialPremiumPct": 0.35,
+      "premiumPct": 0.3462,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 6.246,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00681R",
       "name": "元大美債20反1",
       "marketPrice": 22.22,
-      "estimatedNav": 22.3912,
-      "officialPremiumPct": -0.76,
-      "premiumPct": -0.7646,
+      "estimatedNav": 22.3977,
+      "officialPremiumPct": -0.79,
+      "premiumPct": -0.7934,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 22.3865,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00682U",
       "name": "期元大美元指數",
       "marketPrice": 21.81,
-      "estimatedNav": 21.8,
-      "officialPremiumPct": 0.05,
-      "premiumPct": 0.0459,
+      "estimatedNav": 21.81,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 21.78,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00683L",
       "name": "期元大美元指正2",
       "marketPrice": 23.92,
-      "estimatedNav": 24.02,
-      "officialPremiumPct": -0.42,
-      "premiumPct": -0.4163,
+      "estimatedNav": 24.05,
+      "officialPremiumPct": -0.54,
+      "premiumPct": -0.5405,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 23.99,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00684R",
       "name": "期元大美元指反1",
       "marketPrice": 14.35,
-      "estimatedNav": 14.44,
-      "officialPremiumPct": -0.62,
-      "premiumPct": -0.6233,
+      "estimatedNav": 14.43,
+      "officialPremiumPct": -0.55,
+      "premiumPct": -0.5544,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 14.45,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00685L",
       "name": "群益臺灣加權正2",
-      "marketPrice": 8,
+      "marketPrice": 8.0,
       "estimatedNav": 8.01,
       "officialPremiumPct": -0.12,
       "premiumPct": -0.1248,
@@ -1210,20 +1210,20 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 27.6564,
       "recordDate": "20261208",
-      "recordTime": "16:01:45",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
       "code": "00687C",
       "name": "國泰20年美債+櫃U(基金之配息來源可能為收益平準金)",
       "marketPrice": 9.06,
-      "estimatedNav": 9.0357,
+      "estimatedNav": 9.0356,
       "officialPremiumPct": 0.27,
-      "premiumPct": 0.2689,
+      "premiumPct": 0.27,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 9.0431,
       "recordDate": "20261208",
-      "recordTime": "16:01:46",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
@@ -1236,7 +1236,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 6.2275,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "3"
     },
     {
@@ -1249,7 +1249,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 23.4904,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "3"
     },
     {
@@ -1262,7 +1262,7 @@
       "issuerUrl": "https://www.megafunds.com.tw/MEGA/etf/trade_estimate_terms.aspx",
       "previousNav": 61.24,
       "recordDate": "20261208",
-      "recordTime": "16:03:03",
+      "recordTime": "16:59:48",
       "status": "1"
     },
     {
@@ -1275,85 +1275,85 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 77.62,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
       "code": "00693U",
       "name": "街口標普高盛黃豆ER指數股票型期貨信託基金",
       "marketPrice": 22.82,
-      "estimatedNav": 22.85,
-      "officialPremiumPct": -0.14,
-      "premiumPct": -0.1313,
+      "estimatedNav": 22.8,
+      "officialPremiumPct": 0.08,
+      "premiumPct": 0.0877,
       "issuerUrl": "https://www.jkoam.com/etf/predict",
       "previousNav": 22.75,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:01:15",
       "status": "3"
     },
     {
       "code": "00694B",
       "name": "富邦美債1-3",
       "marketPrice": 43.15,
-      "estimatedNav": 43.0961,
-      "officialPremiumPct": 0.13,
-      "premiumPct": 0.1251,
+      "estimatedNav": 43.0918,
+      "officialPremiumPct": 0.14,
+      "premiumPct": 0.1351,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 43.1392,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "3"
     },
     {
       "code": "00695B",
       "name": "富邦美債7-10",
       "marketPrice": 35.48,
-      "estimatedNav": 35.4018,
-      "officialPremiumPct": 0.22,
-      "premiumPct": 0.2209,
+      "estimatedNav": 35.3853,
+      "officialPremiumPct": 0.27,
+      "premiumPct": 0.2676,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 35.4589,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "3"
     },
     {
       "code": "00696B",
       "name": "富邦美債20年",
       "marketPrice": 28.7,
-      "estimatedNav": 28.6335,
-      "officialPremiumPct": 0.23,
-      "premiumPct": 0.2322,
+      "estimatedNav": 28.6109,
+      "officialPremiumPct": 0.31,
+      "premiumPct": 0.3114,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 28.6788,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "3"
     },
     {
       "code": "00697B",
       "name": "元大美債7-10",
       "marketPrice": 36.1,
-      "estimatedNav": 36.0257,
-      "officialPremiumPct": 0.21,
-      "premiumPct": 0.2062,
+      "estimatedNav": 36.0267,
+      "officialPremiumPct": 0.2,
+      "premiumPct": 0.2035,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 36.0592,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00700",
       "name": "富邦恒生國企",
       "marketPrice": 16.21,
-      "estimatedNav": 16.29,
-      "officialPremiumPct": -0.49,
-      "premiumPct": -0.4911,
+      "estimatedNav": 16.27,
+      "officialPremiumPct": -0.37,
+      "premiumPct": -0.3688,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 16.15,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
@@ -1366,7 +1366,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 38.33,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "1"
     },
     {
@@ -1379,72 +1379,72 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 26.09,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "3"
     },
     {
       "code": "00703",
       "name": "台新MSCI中國基金",
       "marketPrice": 17.57,
-      "estimatedNav": 17.65,
-      "officialPremiumPct": -0.44,
-      "premiumPct": -0.4533,
+      "estimatedNav": 17.63,
+      "officialPremiumPct": -0.32,
+      "premiumPct": -0.3403,
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 17.43,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "2"
     },
     {
       "code": "00706L",
       "name": "期元大S&P日圓正2",
       "marketPrice": 18.38,
-      "estimatedNav": 18.4,
-      "officialPremiumPct": -0.11,
-      "premiumPct": -0.1087,
+      "estimatedNav": 18.38,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 18.44,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00707R",
       "name": "期元大S&P日圓反1",
       "marketPrice": 32.78,
-      "estimatedNav": 33.01,
-      "officialPremiumPct": -0.7,
-      "premiumPct": -0.6968,
+      "estimatedNav": 33.03,
+      "officialPremiumPct": -0.76,
+      "premiumPct": -0.7569,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 32.97,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00708L",
       "name": "期元大S&P黃金正2",
       "marketPrice": 57.5,
-      "estimatedNav": 57.77,
-      "officialPremiumPct": -0.47,
-      "premiumPct": -0.4674,
+      "estimatedNav": 57.5,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 57.05,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00709",
       "name": "富邦歐洲",
       "marketPrice": 40.35,
-      "estimatedNav": 40.48,
-      "officialPremiumPct": -0.32,
-      "premiumPct": -0.3211,
+      "estimatedNav": 40.49,
+      "officialPremiumPct": -0.35,
+      "premiumPct": -0.3458,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 40.22,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "3"
     },
     {
@@ -1452,12 +1452,12 @@
       "name": "復華彭博非投等債",
       "marketPrice": 18.97,
       "estimatedNav": 18.97,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 18.99,
       "recordDate": "20261208",
-      "recordTime": "16:02:44",
+      "recordTime": "16:59:58",
       "status": "3"
     },
     {
@@ -1470,7 +1470,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 15.4,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:58",
       "status": "3"
     },
     {
@@ -1483,7 +1483,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 6.57,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "3"
     },
     {
@@ -1509,46 +1509,46 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 22.38,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00715L",
       "name": "街口標普高盛布蘭特原油ER單日正向2倍指數股票型期貨信託基金",
-      "marketPrice": 60,
-      "estimatedNav": 61,
-      "officialPremiumPct": -1.64,
-      "premiumPct": -1.6393,
+      "marketPrice": 60.0,
+      "estimatedNav": 60.32,
+      "officialPremiumPct": -0.54,
+      "premiumPct": -0.5305,
       "issuerUrl": "https://www.jkoam.com/etf/predict",
       "previousNav": 60.04,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:01:15",
       "status": "3"
     },
     {
       "code": "00717",
       "name": "富邦美國特別股",
       "marketPrice": 13.64,
-      "estimatedNav": 13.7,
-      "officialPremiumPct": -0.44,
-      "premiumPct": -0.438,
+      "estimatedNav": 13.71,
+      "officialPremiumPct": -0.51,
+      "premiumPct": -0.5106,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 13.71,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "3"
     },
     {
       "code": "00719B",
       "name": "元大美債1-3",
       "marketPrice": 32.12,
-      "estimatedNav": 32.1146,
+      "estimatedNav": 32.113,
       "officialPremiumPct": 0.02,
-      "premiumPct": 0.0168,
+      "premiumPct": 0.0218,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 32.116,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -1561,7 +1561,7 @@
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 32.136,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -1574,7 +1574,7 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 34.0503,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -1587,7 +1587,7 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 28.576,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -1600,33 +1600,33 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 33.0708,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00725B",
       "name": "國泰投資級公司債(基金之配息來源可能為收益平準金且並無保證收益及配息)",
       "marketPrice": 34.01,
-      "estimatedNav": 34.0078,
-      "officialPremiumPct": 0.01,
-      "premiumPct": 0.0065,
+      "estimatedNav": 34.0084,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0047,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 33.9947,
       "recordDate": "20261208",
-      "recordTime": "16:01:45",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
       "code": "00726B",
       "name": "國泰新興投等債(基金之配息來源可能為收益平準金且並無保證收益及配息)",
       "marketPrice": 32.1,
-      "estimatedNav": 32.0251,
-      "officialPremiumPct": 0.23,
-      "premiumPct": 0.2339,
+      "estimatedNav": 32.0308,
+      "officialPremiumPct": 0.22,
+      "premiumPct": 0.216,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 32.0651,
       "recordDate": "20261208",
-      "recordTime": "16:01:45",
+      "recordTime": "16:59:48",
       "status": "4"
     },
     {
@@ -1639,7 +1639,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 39.5551,
       "recordDate": "20261208",
-      "recordTime": "16:01:45",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
@@ -1652,7 +1652,7 @@
       "issuerUrl": "https://www.fsitc.com.tw/ETFList.aspx#TabLinkdivEditTab1",
       "previousNav": 51.06,
       "recordDate": "20261208",
-      "recordTime": "16:03:23",
+      "recordTime": "17:01:01",
       "status": "1"
     },
     {
@@ -1665,7 +1665,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 25.56,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
@@ -1678,7 +1678,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 84.56,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "1"
     },
     {
@@ -1691,7 +1691,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 53.54,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
@@ -1704,20 +1704,20 @@
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 15.4,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "4"
     },
     {
       "code": "00735",
       "name": "國泰臺韓科技",
       "marketPrice": 83.5,
-      "estimatedNav": 83.82,
-      "officialPremiumPct": -0.38,
-      "premiumPct": -0.3818,
+      "estimatedNav": 83.85,
+      "officialPremiumPct": -0.42,
+      "premiumPct": -0.4174,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 83.3,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "2"
     },
     {
@@ -1730,33 +1730,33 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 29.6,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "4"
     },
     {
       "code": "00737",
       "name": "國泰AI機器人",
       "marketPrice": 37.25,
-      "estimatedNav": 37.09,
-      "officialPremiumPct": 0.43,
-      "premiumPct": 0.4314,
+      "estimatedNav": 37.08,
+      "officialPremiumPct": 0.46,
+      "premiumPct": 0.4585,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 37.01,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "4"
     },
     {
       "code": "00738U",
       "name": "期元大道瓊白銀",
       "marketPrice": 35.87,
-      "estimatedNav": 35.82,
-      "officialPremiumPct": 0.14,
-      "premiumPct": 0.1396,
+      "estimatedNav": 35.75,
+      "officialPremiumPct": 0.34,
+      "premiumPct": 0.3357,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 35.16,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -1769,7 +1769,7 @@
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 24.91,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
@@ -1782,7 +1782,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 37.2187,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
@@ -1795,7 +1795,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 37.4035,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
@@ -1803,12 +1803,12 @@
       "name": "富邦A級公司債",
       "marketPrice": 34.91,
       "estimatedNav": 34.9098,
-      "officialPremiumPct": 0,
+      "officialPremiumPct": 0.0,
       "premiumPct": 0.0006,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 34.9473,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
@@ -1821,7 +1821,7 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 30.45,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
@@ -1834,7 +1834,7 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 31.23,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
@@ -1847,20 +1847,20 @@
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 30.8037,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00752",
       "name": "中信中國50",
       "marketPrice": 20.59,
-      "estimatedNav": 20.67,
-      "officialPremiumPct": -0.39,
-      "premiumPct": -0.387,
+      "estimatedNav": 20.65,
+      "officialPremiumPct": -0.29,
+      "premiumPct": -0.2906,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 20.42,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
@@ -1873,7 +1873,7 @@
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 6.94,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
@@ -1886,7 +1886,7 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 31.686,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -1899,7 +1899,7 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 32.0496,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -1912,20 +1912,20 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 29.5666,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00757",
       "name": "統一FANG+",
       "marketPrice": 127.55,
-      "estimatedNav": 128.43,
-      "officialPremiumPct": -0.69,
-      "premiumPct": -0.6852,
+      "estimatedNav": 128.32,
+      "officialPremiumPct": -0.6,
+      "premiumPct": -0.6001,
       "issuerUrl": "https://www.ezmoney.com.tw/ETF/Transaction/RiskDisclosure?actionName=Estimate",
       "previousNav": 126.53,
       "recordDate": "20261208",
-      "recordTime": "16:03:03",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
@@ -1938,7 +1938,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 50.76,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:58",
       "status": "3"
     },
     {
@@ -1951,7 +1951,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 53.76,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "3"
     },
     {
@@ -1964,46 +1964,46 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 51.42,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "3"
     },
     {
       "code": "00761B",
       "name": "國泰A級公司債(基金之配息來源可能為收益平準金)",
       "marketPrice": 33.54,
-      "estimatedNav": 33.4714,
+      "estimatedNav": 33.4723,
       "officialPremiumPct": 0.2,
-      "premiumPct": 0.205,
+      "premiumPct": 0.2023,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 33.4855,
       "recordDate": "20261208",
-      "recordTime": "16:01:46",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
       "code": "00762",
       "name": "元大全球AI",
       "marketPrice": 91.75,
-      "estimatedNav": 92.32,
-      "officialPremiumPct": -0.62,
-      "premiumPct": -0.6174,
+      "estimatedNav": 92.26,
+      "officialPremiumPct": -0.55,
+      "premiumPct": -0.5528,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 91.17,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
       "code": "00763U",
       "name": "街口道瓊銅ER指數股票型期貨信託基金",
       "marketPrice": 29.12,
-      "estimatedNav": 29.09,
-      "officialPremiumPct": 0.1,
-      "premiumPct": 0.1031,
+      "estimatedNav": 29.06,
+      "officialPremiumPct": 0.2,
+      "premiumPct": 0.2065,
       "issuerUrl": "https://www.jkoam.com/etf/predict",
       "previousNav": 28.67,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:01:15",
       "status": "3"
     },
     {
@@ -2016,7 +2016,7 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 27.6023,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -2029,7 +2029,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 48.6849,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "3"
     },
     {
@@ -2042,7 +2042,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 55.63,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "3"
     },
     {
@@ -2055,33 +2055,33 @@
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 14.98,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00772B",
       "name": "中信高評級公司債",
       "marketPrice": 32.96,
-      "estimatedNav": 32.9362,
+      "estimatedNav": 32.9365,
       "officialPremiumPct": 0.07,
-      "premiumPct": 0.0723,
+      "premiumPct": 0.0713,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 32.9392,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00773B",
       "name": "中信優先金融債",
       "marketPrice": 35.16,
-      "estimatedNav": 35.1459,
+      "estimatedNav": 35.1468,
       "officialPremiumPct": 0.04,
-      "premiumPct": 0.0401,
+      "premiumPct": 0.0376,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 35.1594,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -2090,11 +2090,11 @@
       "marketPrice": 31.49,
       "estimatedNav": 31.49,
       "officialPremiumPct": -0.01,
-      "premiumPct": 0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 31.44,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "3"
     },
     {
@@ -2107,7 +2107,7 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 31.7,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
@@ -2120,59 +2120,59 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 33.55,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
       "code": "00779B",
       "name": "凱基美債25+",
       "marketPrice": 27.91,
-      "estimatedNav": 27.82,
-      "officialPremiumPct": 0.33,
-      "premiumPct": 0.3235,
+      "estimatedNav": 27.81,
+      "officialPremiumPct": 0.36,
+      "premiumPct": 0.3596,
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 27.86,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
       "code": "00780B",
       "name": "國泰A級金融債",
       "marketPrice": 36.92,
-      "estimatedNav": 36.8984,
-      "officialPremiumPct": 0.06,
-      "premiumPct": 0.0585,
+      "estimatedNav": 36.9035,
+      "officialPremiumPct": 0.04,
+      "premiumPct": 0.0447,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 36.9412,
       "recordDate": "20261208",
-      "recordTime": "16:01:46",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
       "code": "00781B",
       "name": "國泰A級科技債",
       "marketPrice": 27.23,
-      "estimatedNav": 27.1196,
+      "estimatedNav": 27.1198,
       "officialPremiumPct": 0.41,
-      "premiumPct": 0.4071,
+      "premiumPct": 0.4063,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 27.1671,
       "recordDate": "20261208",
-      "recordTime": "16:01:46",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
       "code": "00782B",
       "name": "國泰A級公用債",
       "marketPrice": 29.72,
-      "estimatedNav": 29.7322,
+      "estimatedNav": 29.7326,
       "officialPremiumPct": -0.04,
-      "premiumPct": -0.041,
+      "premiumPct": -0.0424,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 29.6971,
       "recordDate": "20261208",
-      "recordTime": "16:01:46",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
@@ -2185,7 +2185,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 24.19,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
@@ -2198,7 +2198,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 34.3683,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
@@ -2211,7 +2211,7 @@
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 32.176,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -2224,7 +2224,7 @@
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 32.3539,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -2237,7 +2237,7 @@
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 29.6698,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -2250,7 +2250,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 46.7666,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "3"
     },
     {
@@ -2263,7 +2263,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 58.1006,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "3"
     },
     {
@@ -2276,33 +2276,33 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 31.2111,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00795B",
       "name": "中信美國公債20年",
       "marketPrice": 26.46,
-      "estimatedNav": 26.4266,
-      "officialPremiumPct": 0.13,
-      "premiumPct": 0.1264,
+      "estimatedNav": 26.4181,
+      "officialPremiumPct": 0.16,
+      "premiumPct": 0.1586,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 26.4197,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00799B",
       "name": "國泰A級醫療債",
       "marketPrice": 29.06,
-      "estimatedNav": 29.0563,
+      "estimatedNav": 29.0567,
       "officialPremiumPct": 0.01,
-      "premiumPct": 0.0127,
+      "premiumPct": 0.0114,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 29.0254,
       "recordDate": "20261208",
-      "recordTime": "16:01:46",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
@@ -2315,20 +2315,20 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 65.63,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "3"
     },
     {
       "code": "00834B",
       "name": "第一金金融債10+",
       "marketPrice": 33.58,
-      "estimatedNav": 33.6612,
-      "officialPremiumPct": -0.24,
-      "premiumPct": -0.2412,
+      "estimatedNav": 33.6354,
+      "officialPremiumPct": -0.16,
+      "premiumPct": -0.1647,
       "issuerUrl": "https://www.fsitc.com.tw/ETFList.aspx#TabLinkdivEditTab1",
       "previousNav": 33.62,
       "recordDate": "20261208",
-      "recordTime": "16:03:23",
+      "recordTime": "17:01:01",
       "status": "3"
     },
     {
@@ -2341,7 +2341,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": 28.26,
       "recordDate": "20261208",
-      "recordTime": "16:02:43",
+      "recordTime": "16:28:07",
       "status": "3"
     },
     {
@@ -2354,7 +2354,7 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 29.16,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
@@ -2367,7 +2367,7 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 27.69,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
@@ -2380,7 +2380,7 @@
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 29.4,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "4"
     },
     {
@@ -2393,7 +2393,7 @@
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 30.77,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "4"
     },
     {
@@ -2406,7 +2406,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 32.6417,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
@@ -2419,33 +2419,33 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 35.6,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
       "code": "00848B",
       "name": "中信新興亞洲債",
       "marketPrice": 33.23,
-      "estimatedNav": 33.162,
-      "officialPremiumPct": 0.21,
-      "premiumPct": 0.2051,
+      "estimatedNav": 33.1557,
+      "officialPremiumPct": 0.22,
+      "premiumPct": 0.2241,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 33.2,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
       "code": "00849B",
       "name": "中信EM主權債0-5",
       "marketPrice": 38.52,
-      "estimatedNav": 38.4707,
+      "estimatedNav": 38.4714,
       "officialPremiumPct": 0.13,
-      "premiumPct": 0.1281,
+      "premiumPct": 0.1263,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 38.4775,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -2465,13 +2465,13 @@
       "code": "00851",
       "name": "台新SG全球AI機器人精選ETF基金",
       "marketPrice": 61.5,
-      "estimatedNav": 61.76,
-      "officialPremiumPct": -0.42,
-      "premiumPct": -0.421,
+      "estimatedNav": 61.77,
+      "officialPremiumPct": -0.44,
+      "premiumPct": -0.4371,
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 61.2,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "4"
     },
     {
@@ -2484,7 +2484,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 31.53,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "3"
     },
     {
@@ -2497,7 +2497,7 @@
       "issuerUrl": "https://www.ezmoney.com.tw/ETF/Transaction/RiskDisclosure?actionName=Estimate",
       "previousNav": 27.19,
       "recordDate": "20261208",
-      "recordTime": "16:02:48",
+      "recordTime": "16:59:49",
       "status": "3"
     },
     {
@@ -2510,7 +2510,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": 39.12,
       "recordDate": "20261208",
-      "recordTime": "16:02:43",
+      "recordTime": "16:28:07",
       "status": "3"
     },
     {
@@ -2523,7 +2523,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": 23.02,
       "recordDate": "20261208",
-      "recordTime": "16:02:43",
+      "recordTime": "16:28:07",
       "status": "3"
     },
     {
@@ -2536,7 +2536,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": 34.68,
       "recordDate": "20261208",
-      "recordTime": "16:02:44",
+      "recordTime": "16:28:07",
       "status": "3"
     },
     {
@@ -2549,7 +2549,7 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 42.4046,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -2562,72 +2562,72 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 38.9257,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00861",
       "name": "元大全球未來通訊",
-      "marketPrice": 74,
-      "estimatedNav": 74.15,
-      "officialPremiumPct": -0.2,
-      "premiumPct": -0.2023,
+      "marketPrice": 74.0,
+      "estimatedNav": 74.14,
+      "officialPremiumPct": -0.19,
+      "premiumPct": -0.1888,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 73.53,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
       "code": "00862B",
       "name": "中信投資級公司債",
       "marketPrice": 30.76,
-      "estimatedNav": 30.6784,
-      "officialPremiumPct": 0.27,
-      "premiumPct": 0.266,
+      "estimatedNav": 30.6742,
+      "officialPremiumPct": 0.28,
+      "premiumPct": 0.2797,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 30.6801,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00863B",
       "name": "中信全球電信債",
       "marketPrice": 30.85,
-      "estimatedNav": 30.8265,
+      "estimatedNav": 30.8264,
       "officialPremiumPct": 0.08,
-      "premiumPct": 0.0762,
+      "premiumPct": 0.0766,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 30.8325,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00864B",
       "name": "中信美國公債0-1",
       "marketPrice": 47.65,
-      "estimatedNav": 47.6277,
-      "officialPremiumPct": 0.05,
-      "premiumPct": 0.0468,
+      "estimatedNav": 47.6286,
+      "officialPremiumPct": 0.04,
+      "premiumPct": 0.0449,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 47.6083,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00865B",
       "name": "國泰US短期公債",
-      "marketPrice": 51,
-      "estimatedNav": 51.0265,
+      "marketPrice": 51.0,
+      "estimatedNav": 51.0262,
       "officialPremiumPct": -0.05,
-      "premiumPct": -0.0519,
+      "premiumPct": -0.0513,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 51.0333,
       "recordDate": "20261208",
-      "recordTime": "16:01:46",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
@@ -2640,59 +2640,59 @@
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 29.51,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "3"
     },
     {
       "code": "00870B",
       "name": "元大15年EM主權債",
-      "marketPrice": 27,
+      "marketPrice": 27.0,
       "estimatedNav": 27.1223,
       "officialPremiumPct": -0.45,
       "premiumPct": -0.4509,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 27.1162,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00875",
       "name": "國泰網路資安",
       "marketPrice": 68.6,
-      "estimatedNav": 68.61,
-      "officialPremiumPct": -0.01,
-      "premiumPct": -0.0146,
+      "estimatedNav": 68.6,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 68.66,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "4"
     },
     {
       "code": "00876",
-      "name": "元大全球5G ",
+      "name": "元大全球5G",
       "marketPrice": 70.65,
-      "estimatedNav": 70.75,
-      "officialPremiumPct": -0.14,
-      "premiumPct": -0.1413,
+      "estimatedNav": 70.73,
+      "officialPremiumPct": -0.11,
+      "premiumPct": -0.1131,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 69.7,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
       "code": "00877",
       "name": "復華中國5G",
-      "marketPrice": 24,
+      "marketPrice": 24.0,
       "estimatedNav": 24.06,
       "officialPremiumPct": -0.25,
       "premiumPct": -0.2494,
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 23.52,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "2"
     },
     {
@@ -2705,7 +2705,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 28.3,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "1"
     },
     {
@@ -2718,7 +2718,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 40.21,
       "recordDate": "20261208",
-      "recordTime": "16:01:49",
+      "recordTime": "16:59:50",
       "status": "1"
     },
     {
@@ -2731,20 +2731,20 @@
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 15.21,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "16:47:15",
       "status": "2"
     },
     {
       "code": "00884B",
       "name": "中信低碳新興債",
       "marketPrice": 28.25,
-      "estimatedNav": 28.1516,
+      "estimatedNav": 28.1509,
       "officialPremiumPct": 0.35,
-      "premiumPct": 0.3495,
+      "premiumPct": 0.352,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 28.1649,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -2757,20 +2757,20 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 17.29,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "2"
     },
     {
       "code": "00886",
       "name": "永豐美國科技",
       "marketPrice": 47.22,
-      "estimatedNav": 47,
+      "estimatedNav": 47.0,
       "officialPremiumPct": 0.47,
       "premiumPct": 0.4681,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": 47.07,
       "recordDate": "20261208",
-      "recordTime": "16:02:44",
+      "recordTime": "16:28:07",
       "status": "3"
     },
     {
@@ -2783,7 +2783,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": 12.97,
       "recordDate": "20261208",
-      "recordTime": "16:02:44",
+      "recordTime": "16:28:07",
       "status": "2"
     },
     {
@@ -2794,7 +2794,7 @@
       "officialPremiumPct": 0.19,
       "premiumPct": 0.1895,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 26.3,
+      "previousNav": 26.39,
       "recordDate": "20261208",
       "recordTime": "13:59:58",
       "status": "1"
@@ -2809,7 +2809,7 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 31.13,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
@@ -2835,7 +2835,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 28.95,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
@@ -2848,7 +2848,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 37.18,
       "recordDate": "20261208",
-      "recordTime": "16:01:50",
+      "recordTime": "16:59:50",
       "status": "4"
     },
     {
@@ -2868,13 +2868,13 @@
       "code": "00895",
       "name": "富邦未來車",
       "marketPrice": 42.56,
-      "estimatedNav": 42.34,
-      "officialPremiumPct": 0.52,
-      "premiumPct": 0.5196,
+      "estimatedNav": 42.33,
+      "officialPremiumPct": 0.54,
+      "premiumPct": 0.5433,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 42.33,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
@@ -2894,13 +2894,13 @@
       "code": "00897",
       "name": "富邦基因免疫生技",
       "marketPrice": 14.35,
-      "estimatedNav": 14.32,
-      "officialPremiumPct": 0.21,
-      "premiumPct": 0.2095,
+      "estimatedNav": 14.33,
+      "officialPremiumPct": 0.14,
+      "premiumPct": 0.1396,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 14.32,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
@@ -2913,20 +2913,20 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 11.13,
       "recordDate": "20261208",
-      "recordTime": "16:01:50",
+      "recordTime": "16:59:50",
       "status": "4"
     },
     {
       "code": "00899",
       "name": "FT潔淨能源",
       "marketPrice": 21.04,
-      "estimatedNav": 21.07,
-      "officialPremiumPct": -0.14,
-      "premiumPct": -0.1424,
+      "estimatedNav": 21.18,
+      "officialPremiumPct": -0.66,
+      "premiumPct": -0.661,
       "issuerUrl": "https://www.ftft.com.tw/etf/estimate",
       "previousNav": 21.09,
       "recordDate": "20261208",
-      "recordTime": "16:03:01",
+      "recordTime": "16:59:46",
       "status": "3"
     },
     {
@@ -2939,7 +2939,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 16.5,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
@@ -2950,7 +2950,7 @@
       "officialPremiumPct": -0.41,
       "premiumPct": -0.4082,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 29.32,
+      "previousNav": 29.4,
       "recordDate": "20261208",
       "recordTime": "13:59:59",
       "status": "1"
@@ -2959,26 +2959,26 @@
       "code": "00902",
       "name": "中信電池及儲能",
       "marketPrice": 10.56,
-      "estimatedNav": 10.6,
-      "officialPremiumPct": -0.38,
-      "premiumPct": -0.3774,
+      "estimatedNav": 10.59,
+      "officialPremiumPct": -0.28,
+      "premiumPct": -0.2833,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 10.34,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
       "code": "00903",
       "name": "富邦元宇宙",
       "marketPrice": 17.39,
-      "estimatedNav": 17.33,
-      "officialPremiumPct": 0.35,
-      "premiumPct": 0.3462,
+      "estimatedNav": 17.35,
+      "officialPremiumPct": 0.23,
+      "premiumPct": 0.2305,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 17.33,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
@@ -2991,7 +2991,7 @@
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 31.74,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "1"
     },
     {
@@ -3004,7 +3004,7 @@
       "issuerUrl": "https://www.ftft.com.tw/etf/estimate",
       "previousNav": 21.11,
       "recordDate": "20261208",
-      "recordTime": "16:03:01",
+      "recordTime": "16:59:46",
       "status": "1"
     },
     {
@@ -3015,7 +3015,7 @@
       "officialPremiumPct": -0.18,
       "premiumPct": -0.1821,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 16.34,
+      "previousNav": 16.47,
       "recordDate": "20261208",
       "recordTime": "13:59:59",
       "status": "1"
@@ -3024,13 +3024,13 @@
       "code": "00908",
       "name": "富邦入息REITs+",
       "marketPrice": 14.89,
-      "estimatedNav": 14.91,
-      "officialPremiumPct": -0.13,
-      "premiumPct": -0.1341,
+      "estimatedNav": 14.9,
+      "officialPremiumPct": -0.07,
+      "premiumPct": -0.0671,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 14.9,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
@@ -3043,33 +3043,33 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 28.72,
       "recordDate": "20261208",
-      "recordTime": "16:01:50",
+      "recordTime": "16:59:50",
       "status": "4"
     },
     {
       "code": "00910",
       "name": "第一金太空衛星",
       "marketPrice": 48.78,
-      "estimatedNav": 49.0757,
-      "officialPremiumPct": -0.6,
-      "premiumPct": -0.6025,
+      "estimatedNav": 49.0578,
+      "officialPremiumPct": -0.57,
+      "premiumPct": -0.5663,
       "issuerUrl": "https://www.fsitc.com.tw/ETFList.aspx#TabLinkdivEditTab1",
       "previousNav": 48.41,
       "recordDate": "20261208",
-      "recordTime": "16:03:23",
+      "recordTime": "17:01:00",
       "status": "4"
     },
     {
       "code": "00911",
       "name": "兆豐洲際半導體",
       "marketPrice": 42.02,
-      "estimatedNav": 41.38,
-      "officialPremiumPct": 1.55,
-      "premiumPct": 1.5466,
+      "estimatedNav": 41.37,
+      "officialPremiumPct": 1.57,
+      "premiumPct": 1.5712,
       "issuerUrl": "https://www.megafunds.com.tw/MEGA/etf/trade_estimate_terms.aspx",
       "previousNav": 41.34,
       "recordDate": "20261208",
-      "recordTime": "16:03:02",
+      "recordTime": "16:59:47",
       "status": "3"
     },
     {
@@ -3095,7 +3095,7 @@
       "issuerUrl": "https://www.megafunds.com.tw/MEGA/etf/trade_estimate_terms.aspx",
       "previousNav": 37.56,
       "recordDate": "20261208",
-      "recordTime": "16:03:03",
+      "recordTime": "16:59:48",
       "status": "1"
     },
     {
@@ -3108,7 +3108,7 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 28.38,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "1"
     },
     {
@@ -3121,7 +3121,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 27.45,
       "recordDate": "20261208",
-      "recordTime": "16:01:50",
+      "recordTime": "16:59:50",
       "status": "4"
     },
     {
@@ -3129,12 +3129,12 @@
       "name": "中信特選金融",
       "marketPrice": 23.03,
       "estimatedNav": 23.03,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 22.99,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
@@ -3147,7 +3147,7 @@
       "issuerUrl": "https://www.uobam.com.tw/fund/etf/estimate",
       "previousNav": 29.2,
       "recordDate": "20261208",
-      "recordTime": "16:03:13",
+      "recordTime": "17:00:00",
       "status": "1"
     },
     {
@@ -3167,13 +3167,13 @@
       "code": "00920",
       "name": "富邦ESG綠色電力",
       "marketPrice": 21.63,
-      "estimatedNav": 21.69,
-      "officialPremiumPct": -0.28,
-      "premiumPct": -0.2766,
+      "estimatedNav": 21.68,
+      "officialPremiumPct": -0.23,
+      "premiumPct": -0.2306,
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 21.47,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
@@ -3186,7 +3186,7 @@
       "issuerUrl": "https://www.megafunds.com.tw/MEGA/etf/trade_estimate_terms.aspx",
       "previousNav": 20.14,
       "recordDate": "20261208",
-      "recordTime": "16:03:03",
+      "recordTime": "16:59:48",
       "status": "1"
     },
     {
@@ -3199,13 +3199,13 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 33.13,
       "recordDate": "20261208",
-      "recordTime": "16:01:50",
+      "recordTime": "16:59:50",
       "status": "1"
     },
     {
       "code": "00923",
       "name": "群益台ESG低碳50",
-      "marketPrice": 33,
+      "marketPrice": 33.0,
       "estimatedNav": 32.94,
       "officialPremiumPct": 0.18,
       "premiumPct": 0.1821,
@@ -3225,20 +3225,20 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 30.54,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "3"
     },
     {
       "code": "00926",
       "name": "凱基全球菁英55",
       "marketPrice": 25.98,
-      "estimatedNav": 25.98,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "estimatedNav": 25.97,
+      "officialPremiumPct": 0.04,
+      "premiumPct": 0.0385,
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 25.91,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
@@ -3277,7 +3277,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 22.47,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:49",
       "status": "1"
     },
     {
@@ -3298,12 +3298,12 @@
       "name": "統一美債20年",
       "marketPrice": 13.33,
       "estimatedNav": 13.31,
-      "officialPremiumPct": 0.08,
+      "officialPremiumPct": 0.15,
       "premiumPct": 0.1503,
       "issuerUrl": "https://www.ezmoney.com.tw/ETF/Transaction/RiskDisclosure?actionName=Estimate",
       "previousNav": 13.32,
       "recordDate": "20261208",
-      "recordTime": "16:03:01",
+      "recordTime": "16:59:47",
       "status": "3"
     },
     {
@@ -3316,20 +3316,20 @@
       "issuerUrl": "https://www.megafunds.com.tw/MEGA/etf/trade_estimate_terms.aspx",
       "previousNav": 15.04,
       "recordDate": "20261208",
-      "recordTime": "16:03:03",
+      "recordTime": "16:59:48",
       "status": "1"
     },
     {
       "code": "00933B",
       "name": "國泰10Y+金融債(基金之配息來源可能為收益平準金)",
       "marketPrice": 15.73,
-      "estimatedNav": 15.7403,
+      "estimatedNav": 15.7413,
       "officialPremiumPct": -0.07,
-      "premiumPct": -0.0654,
+      "premiumPct": -0.0718,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 15.7363,
       "recordDate": "20261208",
-      "recordTime": "16:01:46",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
@@ -3337,8 +3337,8 @@
       "name": "中信成長高股息",
       "marketPrice": 25.61,
       "estimatedNav": 25.61,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 25.3,
       "recordDate": "20261208",
@@ -3355,20 +3355,20 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 45.16,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "1"
     },
     {
       "code": "00936",
       "name": "台新臺灣永續高息中小型ETF基金",
       "marketPrice": 18.4,
-      "estimatedNav": 18.39,
+      "estimatedNav": 18.4,
       "officialPremiumPct": 0.03,
-      "premiumPct": 0.0544,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 18.07,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "1"
     },
     {
@@ -3381,7 +3381,7 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 14.2526,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -3394,20 +3394,20 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 22.71,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "1"
     },
     {
       "code": "00939",
       "name": "統一台灣高息動能",
-      "marketPrice": 21,
+      "marketPrice": 21.0,
       "estimatedNav": 20.97,
       "officialPremiumPct": 0.14,
       "premiumPct": 0.1431,
       "issuerUrl": "https://www.ezmoney.com.tw/ETF/Transaction/RiskDisclosure?actionName=Estimate",
       "previousNav": 20.81,
       "recordDate": "20261208",
-      "recordTime": "16:02:59",
+      "recordTime": "16:59:45",
       "status": "1"
     },
     {
@@ -3427,13 +3427,13 @@
       "code": "00941",
       "name": "中信上游半導體",
       "marketPrice": 22.71,
-      "estimatedNav": 22.7,
-      "officialPremiumPct": 0.04,
-      "premiumPct": 0.0441,
+      "estimatedNav": 22.68,
+      "officialPremiumPct": 0.13,
+      "premiumPct": 0.1323,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 22.48,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
@@ -3441,12 +3441,12 @@
       "name": "台新美國20年期以上A級公司債券ETF基金",
       "marketPrice": 13.96,
       "estimatedNav": 13.96,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 13.95,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "4"
     },
     {
@@ -3459,7 +3459,7 @@
       "issuerUrl": "https://www.megafunds.com.tw/MEGA/etf/trade_estimate_terms.aspx",
       "previousNav": 17.65,
       "recordDate": "20261208",
-      "recordTime": "16:03:03",
+      "recordTime": "16:59:48",
       "status": "1"
     },
     {
@@ -3472,7 +3472,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 18.31,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "1"
     },
     {
@@ -3485,7 +3485,7 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 14.58,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
@@ -3511,20 +3511,20 @@
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 28.3,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "1"
     },
     {
       "code": "00948B",
       "name": "中信優息投資級債",
       "marketPrice": 9.19,
-      "estimatedNav": 9.1906,
-      "officialPremiumPct": -0.01,
-      "premiumPct": -0.0065,
+      "estimatedNav": 9.19,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 9.1913,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
@@ -3537,7 +3537,7 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 19.54,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "2"
     },
     {
@@ -3550,20 +3550,20 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 13.82,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
       "code": "00951",
       "name": "台新日本半導體ETF基金",
       "marketPrice": 11.28,
-      "estimatedNav": 11.32,
-      "officialPremiumPct": -0.35,
-      "premiumPct": -0.3534,
+      "estimatedNav": 11.31,
+      "officialPremiumPct": -0.3,
+      "premiumPct": -0.2653,
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
-      "previousNav": 11,
+      "previousNav": 11.0,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "2"
     },
     {
@@ -3576,7 +3576,7 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 13.48,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "1"
     },
     {
@@ -3589,46 +3589,46 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 9.5544,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00954",
       "name": "中信日本半導體",
       "marketPrice": 14.21,
-      "estimatedNav": 14.27,
-      "officialPremiumPct": -0.42,
-      "premiumPct": -0.4205,
+      "estimatedNav": 14.26,
+      "officialPremiumPct": -0.35,
+      "premiumPct": -0.3506,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 13.88,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
       "code": "00955",
       "name": "中信日本商社",
       "marketPrice": 15.93,
-      "estimatedNav": 15.96,
-      "officialPremiumPct": -0.19,
-      "premiumPct": -0.188,
+      "estimatedNav": 15.95,
+      "officialPremiumPct": -0.13,
+      "premiumPct": -0.1254,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 16.07,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
       "code": "00956",
       "name": "中信日經高股息",
       "marketPrice": 13.49,
-      "estimatedNav": 13.45,
-      "officialPremiumPct": 0.3,
-      "premiumPct": 0.2974,
+      "estimatedNav": 13.44,
+      "officialPremiumPct": 0.37,
+      "premiumPct": 0.372,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 13.52,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
@@ -3636,12 +3636,12 @@
       "name": "兆豐US優選投等債",
       "marketPrice": 13.06,
       "estimatedNav": 13.06,
-      "officialPremiumPct": 0.02,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.04,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.megafunds.com.tw/MEGA/etf/trade_estimate_terms.aspx",
       "previousNav": 13.05,
       "recordDate": "20261208",
-      "recordTime": "16:03:02",
+      "recordTime": "16:59:47",
       "status": "3"
     },
     {
@@ -3654,7 +3654,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": 9.09,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:28:07",
       "status": "3"
     },
     {
@@ -3663,24 +3663,24 @@
       "marketPrice": 9.02,
       "estimatedNav": 9.02,
       "officialPremiumPct": -0.05,
-      "premiumPct": 0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.uobam.com.tw/fund/etf/estimate",
       "previousNav": 9.03,
       "recordDate": "20261208",
-      "recordTime": "16:03:13",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
       "code": "00960",
       "name": "野村全球航運龍頭",
       "marketPrice": 21.97,
-      "estimatedNav": 21.98,
-      "officialPremiumPct": -0.05,
-      "premiumPct": -0.0455,
+      "estimatedNav": 21.97,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
-      "previousNav": 22,
+      "previousNav": 22.0,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "4"
     },
     {
@@ -3693,7 +3693,7 @@
       "issuerUrl": "https://www.ftft.com.tw/etf/estimate",
       "previousNav": 11.68,
       "recordDate": "20261208",
-      "recordTime": "16:03:01",
+      "recordTime": "16:59:46",
       "status": "1"
     },
     {
@@ -3701,51 +3701,51 @@
       "name": "台新臺灣AI優息動能ETF基金",
       "marketPrice": 11.68,
       "estimatedNav": 11.71,
-      "officialPremiumPct": -0.26,
+      "officialPremiumPct": -0.27,
       "premiumPct": -0.2562,
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 11.46,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "1"
     },
     {
       "code": "00963",
       "name": "中信全球高股息",
       "marketPrice": 12.25,
-      "estimatedNav": 12.24,
-      "officialPremiumPct": 0.08,
-      "premiumPct": 0.0817,
+      "estimatedNav": 12.25,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 12.22,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
       "code": "00964",
       "name": "中信亞太高股息",
       "marketPrice": 13.06,
-      "estimatedNav": 13.11,
-      "officialPremiumPct": -0.38,
-      "premiumPct": -0.3814,
+      "estimatedNav": 13.1,
+      "officialPremiumPct": -0.31,
+      "premiumPct": -0.3053,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 13.04,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
       "code": "00965",
       "name": "元大航太防衛科技",
       "marketPrice": 23.28,
-      "estimatedNav": 23.34,
-      "officialPremiumPct": -0.26,
-      "premiumPct": -0.2571,
+      "estimatedNav": 23.32,
+      "officialPremiumPct": -0.17,
+      "premiumPct": -0.1715,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 23.21,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
@@ -3758,20 +3758,20 @@
       "issuerUrl": "https://www.ezmoney.com.tw/ETF/Transaction/RiskDisclosure?actionName=Estimate",
       "previousNav": 13.48,
       "recordDate": "20261208",
-      "recordTime": "16:02:53",
+      "recordTime": "16:59:54",
       "status": "3"
     },
     {
       "code": "00967B",
       "name": "元大優息美債",
       "marketPrice": 9.1,
-      "estimatedNav": 9.0812,
-      "officialPremiumPct": 0.21,
-      "premiumPct": 0.207,
+      "estimatedNav": 9.0822,
+      "officialPremiumPct": 0.2,
+      "premiumPct": 0.196,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 9.0931,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -3784,20 +3784,20 @@
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 9.0455,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00969B",
       "name": "元大零息超長美債",
       "marketPrice": 8.26,
-      "estimatedNav": 8.2255,
-      "officialPremiumPct": 0.42,
-      "premiumPct": 0.4194,
+      "estimatedNav": 8.2221,
+      "officialPremiumPct": 0.46,
+      "premiumPct": 0.461,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 8.26,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -3810,33 +3810,33 @@
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 9.02,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "3"
     },
     {
       "code": "00971",
       "name": "野村美國研發龍頭",
-      "marketPrice": 17,
+      "marketPrice": 17.0,
       "estimatedNav": 16.84,
       "officialPremiumPct": 0.95,
       "premiumPct": 0.9501,
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 16.82,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "3"
     },
     {
       "code": "00972",
       "name": "野村日本動能高息",
       "marketPrice": 22.37,
-      "estimatedNav": 22.42,
-      "officialPremiumPct": -0.22,
-      "premiumPct": -0.223,
+      "estimatedNav": 22.41,
+      "officialPremiumPct": -0.18,
+      "premiumPct": -0.1785,
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 22.58,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "2"
     },
     {
@@ -3849,7 +3849,7 @@
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 12.12,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -3862,7 +3862,7 @@
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 10.08,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -3875,7 +3875,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 15.69,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
@@ -3888,7 +3888,7 @@
       "issuerUrl": "https://www.esunam.com/ETF/trad-info",
       "previousNav": 17.2,
       "recordDate": "20261208",
-      "recordTime": "16:03:17",
+      "recordTime": "16:59:49",
       "status": "1"
     },
     {
@@ -3901,20 +3901,20 @@
       "issuerUrl": "https://www.usitc.com.tw/CustCenter/InstantNav_Preview",
       "previousNav": 18.91,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:05",
       "status": "1"
     },
     {
       "code": "009805",
       "name": "台新美國電力基建息收ETF基金（原名稱：新光美國電力基建息收ETF基金）",
       "marketPrice": 14.15,
-      "estimatedNav": 14.11,
-      "officialPremiumPct": 0.3,
-      "premiumPct": 0.2835,
+      "estimatedNav": 14.12,
+      "officialPremiumPct": 0.23,
+      "premiumPct": 0.2125,
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 14.05,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "3"
     },
     {
@@ -3922,25 +3922,25 @@
       "name": "台新標普500 ETF基金",
       "marketPrice": 12.91,
       "estimatedNav": 12.97,
-      "officialPremiumPct": -0.44,
+      "officialPremiumPct": -0.45,
       "premiumPct": -0.4626,
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 12.91,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "4"
     },
     {
       "code": "009807",
       "name": "台新標普科技精選ETF基金",
       "marketPrice": 14.35,
-      "estimatedNav": 14.38,
-      "officialPremiumPct": -0.21,
-      "premiumPct": -0.2086,
+      "estimatedNav": 14.39,
+      "officialPremiumPct": -0.25,
+      "premiumPct": -0.278,
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 14.23,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "4"
     },
     {
@@ -3966,7 +3966,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 15.38,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "1"
     },
     {
@@ -3979,7 +3979,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 17.86,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "1"
     },
     {
@@ -3987,25 +3987,25 @@
       "name": "台新10年期以上特選全球BBB美元投資等級公司債券ETF基金",
       "marketPrice": 9.15,
       "estimatedNav": 9.15,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 9.15,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "4"
     },
     {
       "code": "00980D",
       "name": "主動聯博投等入息",
       "marketPrice": 19.54,
-      "estimatedNav": 19.5382,
-      "officialPremiumPct": 0.01,
-      "premiumPct": 0.0092,
+      "estimatedNav": 19.529,
+      "officialPremiumPct": 0.06,
+      "premiumPct": 0.0563,
       "issuerUrl": "https://www.abfunds.com.tw/zh-tw/etfs/inav.html",
       "previousNav": 19.53,
       "recordDate": "20261208",
-      "recordTime": "16:03:14",
+      "recordTime": "16:59:44",
       "status": "3"
     },
     {
@@ -4018,20 +4018,20 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 11.23,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
       "code": "009810",
       "name": "玉山全球藍籌100",
       "marketPrice": 20.2,
-      "estimatedNav": 20.19,
-      "officialPremiumPct": 0.05,
-      "premiumPct": 0.0495,
+      "estimatedNav": 20.18,
+      "officialPremiumPct": 0.1,
+      "premiumPct": 0.0991,
       "issuerUrl": "https://www.esunam.com/ETF/trad-info",
       "previousNav": 20.22,
       "recordDate": "20261208",
-      "recordTime": "16:03:17",
+      "recordTime": "16:59:49",
       "status": "3"
     },
     {
@@ -4044,7 +4044,7 @@
       "issuerUrl": "https://www.ezmoney.com.tw/ETF/Transaction/RiskDisclosure?actionName=Estimate",
       "previousNav": 12.55,
       "recordDate": "20261208",
-      "recordTime": "16:02:51",
+      "recordTime": "16:59:52",
       "status": "3"
     },
     {
@@ -4052,25 +4052,25 @@
       "name": "野村日本東證ETF",
       "marketPrice": 12.64,
       "estimatedNav": 12.64,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 12.63,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "2"
     },
     {
       "code": "009813",
       "name": "貝萊德標普卓越50",
       "marketPrice": 10.75,
-      "estimatedNav": 10.74,
-      "officialPremiumPct": 0.11,
-      "premiumPct": 0.0931,
+      "estimatedNav": 10.73,
+      "officialPremiumPct": 0.15,
+      "premiumPct": 0.1864,
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 10.7,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:09:45",
       "status": "3"
     },
     {
@@ -4083,7 +4083,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 11.05,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "3"
     },
     {
@@ -4096,7 +4096,7 @@
       "issuerUrl": "https://www.uobam.com.tw/fund/etf/estimate",
       "previousNav": 10.48,
       "recordDate": "20261208",
-      "recordTime": "16:03:13",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -4109,7 +4109,7 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 13.43,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "1"
     },
     {
@@ -4117,12 +4117,12 @@
       "name": "國泰日本不動產",
       "marketPrice": 8.12,
       "estimatedNav": 8.12,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 8.14,
       "recordDate": "20261208",
-      "recordTime": "16:01:50",
+      "recordTime": "16:59:50",
       "status": "2"
     },
     {
@@ -4135,20 +4135,20 @@
       "issuerUrl": "https://www.hnfunds.com.tw/etf/overview/",
       "previousNav": 17.84,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "009819",
       "name": "中信數據及電力",
       "marketPrice": 8.75,
-      "estimatedNav": 8.7,
-      "officialPremiumPct": 0.57,
-      "premiumPct": 0.5747,
+      "estimatedNav": 8.69,
+      "officialPremiumPct": 0.69,
+      "premiumPct": 0.6904,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 8.7,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -4161,33 +4161,33 @@
       "issuerUrl": "https://www.ezmoney.com.tw/ETF/Transaction/RiskDisclosure?actionName=Estimate",
       "previousNav": 21.54,
       "recordDate": "20261208",
-      "recordTime": "16:02:55",
+      "recordTime": "16:59:56",
       "status": "1"
     },
     {
       "code": "00981B",
       "name": "第一金優選非投債",
       "marketPrice": 8.94,
-      "estimatedNav": 8.9588,
-      "officialPremiumPct": -0.21,
-      "premiumPct": -0.2098,
+      "estimatedNav": 8.9544,
+      "officialPremiumPct": -0.16,
+      "premiumPct": -0.1608,
       "issuerUrl": "https://www.fsitc.com.tw/ETFList.aspx#TabLinkdivEditTab1",
       "previousNav": 8.95,
       "recordDate": "20261208",
-      "recordTime": "16:03:23",
+      "recordTime": "17:01:00",
       "status": "3"
     },
     {
       "code": "00981D",
       "name": "主動中信非投等債",
       "marketPrice": 10.11,
-      "estimatedNav": 10.0989,
+      "estimatedNav": 10.0991,
       "officialPremiumPct": 0.11,
-      "premiumPct": 0.1099,
+      "premiumPct": 0.1079,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 10.1015,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
@@ -4200,20 +4200,20 @@
       "issuerUrl": "https://www.kgifund.com.tw/Fund/RealTimeNav",
       "previousNav": 11.1,
       "recordDate": "20261208",
-      "recordTime": "16:03:21",
+      "recordTime": "17:00:02",
       "status": "3"
     },
     {
       "code": "009820",
       "name": "元大納斯達克精選",
       "marketPrice": 9.02,
-      "estimatedNav": 9,
+      "estimatedNav": 9.0,
       "officialPremiumPct": 0.22,
       "premiumPct": 0.2222,
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 8.91,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -4226,7 +4226,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 11.06,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "4"
     },
     {
@@ -4239,7 +4239,7 @@
       "issuerUrl": "https://www.hnfunds.com.tw/etf/overview/",
       "previousNav": 7.96,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
@@ -4252,33 +4252,33 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 10.15,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "009824",
       "name": "群益美國科技巨頭",
       "marketPrice": 8.95,
-      "estimatedNav": 8.92,
-      "officialPremiumPct": 0.34,
-      "premiumPct": 0.3363,
+      "estimatedNav": 8.91,
+      "officialPremiumPct": 0.45,
+      "premiumPct": 0.4489,
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 8.85,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "009825",
       "name": "聯邦美國金融創新ETF證券投資信託基金",
-      "marketPrice": 9,
-      "estimatedNav": 9.22,
-      "officialPremiumPct": -2.39,
-      "premiumPct": -2.3861,
+      "marketPrice": 9.0,
+      "estimatedNav": 9.23,
+      "officialPremiumPct": -2.49,
+      "premiumPct": -2.4919,
       "issuerUrl": "https://www.usitc.com.tw/CustCenter/InstantNav_Preview",
       "previousNav": 9.06,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:05",
       "status": "3"
     },
     {
@@ -4286,12 +4286,12 @@
       "name": "貝萊德世界股票",
       "marketPrice": 9.79,
       "estimatedNav": 9.77,
-      "officialPremiumPct": 0.21,
+      "officialPremiumPct": 0.22,
       "premiumPct": 0.2047,
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 9.74,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:09:45",
       "status": "4"
     },
     {
@@ -4304,20 +4304,20 @@
       "issuerUrl": "https://www.esunam.com/ETF/trad-info",
       "previousNav": 8.83,
       "recordDate": "20261208",
-      "recordTime": "16:03:17",
+      "recordTime": "16:59:49",
       "status": "3"
     },
     {
       "code": "009828",
       "name": "中信台日韓PCB",
       "marketPrice": 6.96,
-      "estimatedNav": 6.97,
-      "officialPremiumPct": -0.14,
-      "premiumPct": -0.1435,
+      "estimatedNav": 6.96,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 6.98,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
@@ -4330,7 +4330,7 @@
       "issuerUrl": "https://www.uobam.com.tw/fund/etf/estimate",
       "previousNav": 8.57,
       "recordDate": "20261208",
-      "recordTime": "16:03:13",
+      "recordTime": "17:00:00",
       "status": "2"
     },
     {
@@ -4341,7 +4341,7 @@
       "officialPremiumPct": 0.18,
       "premiumPct": 0.1834,
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
-      "previousNav": 16,
+      "previousNav": 16.0,
       "recordDate": "20261208",
       "recordTime": "15:00:00",
       "status": "1"
@@ -4356,7 +4356,7 @@
       "issuerUrl": "https://www.ftft.com.tw/etf/estimate",
       "previousNav": 9.6,
       "recordDate": "20261208",
-      "recordTime": "16:03:01",
+      "recordTime": "16:59:46",
       "status": "3"
     },
     {
@@ -4369,7 +4369,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 9.6048,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
@@ -4377,12 +4377,12 @@
       "name": "兆豐台美動能股債平衡",
       "marketPrice": 12.65,
       "estimatedNav": 12.7,
-      "officialPremiumPct": -0.39,
+      "officialPremiumPct": -0.38,
       "premiumPct": -0.3937,
       "issuerUrl": "https://www.megafunds.com.tw/MEGA/etf/trade_estimate_terms.aspx",
       "previousNav": 12.65,
       "recordDate": "20261208",
-      "recordTime": "16:03:02",
+      "recordTime": "16:59:47",
       "status": "3"
     },
     {
@@ -4395,7 +4395,7 @@
       "issuerUrl": "https://www.ftft.com.tw/etf/estimate",
       "previousNav": 8.58,
       "recordDate": "20261208",
-      "recordTime": "16:03:01",
+      "recordTime": "16:59:46",
       "status": "3"
     },
     {
@@ -4408,46 +4408,46 @@
       "issuerUrl": "https://www.megafunds.com.tw/MEGA/etf/trade_estimate_terms.aspx",
       "previousNav": 9.91,
       "recordDate": "20261208",
-      "recordTime": "16:03:02",
+      "recordTime": "16:59:47",
       "status": "3"
     },
     {
       "code": "009833",
       "name": "野村韓國科技30",
       "marketPrice": 10.58,
-      "estimatedNav": 10.65,
-      "officialPremiumPct": -0.66,
-      "premiumPct": -0.6573,
+      "estimatedNav": 10.64,
+      "officialPremiumPct": -0.56,
+      "premiumPct": -0.5639,
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 10.55,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "2"
     },
     {
       "code": "009834",
       "name": "貝萊德世界黃金",
       "marketPrice": 15.77,
-      "estimatedNav": 15.83,
-      "officialPremiumPct": -0.37,
-      "premiumPct": -0.379,
+      "estimatedNav": 15.79,
+      "officialPremiumPct": -0.12,
+      "premiumPct": -0.1267,
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 15.79,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:09:45",
       "status": "4"
     },
     {
       "code": "009835",
       "name": "貝萊德世界礦業",
       "marketPrice": 15.25,
-      "estimatedNav": 15.32,
-      "officialPremiumPct": -0.49,
-      "premiumPct": -0.4569,
+      "estimatedNav": 15.33,
+      "officialPremiumPct": -0.5,
+      "premiumPct": -0.5219,
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 15.24,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:09:45",
       "status": "4"
     },
     {
@@ -4460,7 +4460,7 @@
       "issuerUrl": "http://www.ctbcinvestments.com/Product/ETFBusiness",
       "previousNav": 10.87,
       "recordDate": "20261208",
-      "recordTime": "16:03:30",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
@@ -4473,7 +4473,7 @@
       "issuerUrl": "https://www.uobam.com.tw/fund/etf/estimate",
       "previousNav": 15.42,
       "recordDate": "20261208",
-      "recordTime": "16:03:13",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -4486,7 +4486,7 @@
       "issuerUrl": "https://websys.fsit.com.tw/FubonETF/Trade/Estimate.aspx",
       "previousNav": 9.8784,
       "recordDate": "20261208",
-      "recordTime": "16:03:22",
+      "recordTime": "17:05:00",
       "status": "4"
     },
     {
@@ -4499,7 +4499,7 @@
       "issuerUrl": "https://etf.allianzgi.com.tw/instant-estimated",
       "previousNav": 12.07,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "16:59:45",
       "status": "1"
     },
     {
@@ -4512,20 +4512,20 @@
       "issuerUrl": "https://www.uobam.com.tw/fund/etf/estimate",
       "previousNav": 15.9,
       "recordDate": "20261208",
-      "recordTime": "16:03:13",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
       "code": "00984D",
       "name": "主動聯博全球非投",
       "marketPrice": 9.55,
-      "estimatedNav": 9.5339,
-      "officialPremiumPct": 0.17,
-      "premiumPct": 0.1689,
+      "estimatedNav": 9.5298,
+      "officialPremiumPct": 0.21,
+      "premiumPct": 0.212,
       "issuerUrl": "https://www.abfunds.com.tw/zh-tw/etfs/inav.html",
       "previousNav": 9.5277,
       "recordDate": "20261208",
-      "recordTime": "16:03:08",
+      "recordTime": "16:59:38",
       "status": "3"
     },
     {
@@ -4538,7 +4538,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 17.02,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "1"
     },
     {
@@ -4551,20 +4551,20 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 10.3529,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00985D",
       "name": "主動貝萊德優投等",
       "marketPrice": 9.93,
-      "estimatedNav": 9.92,
-      "officialPremiumPct": 0.14,
-      "premiumPct": 0.1008,
+      "estimatedNav": 9.91,
+      "officialPremiumPct": 0.22,
+      "premiumPct": 0.2018,
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 9.91,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:09:45",
       "status": "4"
     },
     {
@@ -4577,7 +4577,7 @@
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 12.52,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "4"
     },
     {
@@ -4590,7 +4590,7 @@
       "issuerUrl": "https://www.ftft.com.tw/etf/estimate",
       "previousNav": 9.78,
       "recordDate": "20261208",
-      "recordTime": "16:03:01",
+      "recordTime": "16:59:46",
       "status": "3"
     },
     {
@@ -4598,38 +4598,38 @@
       "name": "主動復華金融債息",
       "marketPrice": 14.3,
       "estimatedNav": 14.3,
-      "officialPremiumPct": 0,
-      "premiumPct": 0,
+      "officialPremiumPct": 0.0,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 14.31,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:49",
       "status": "3"
     },
     {
       "code": "00987A",
       "name": "台新台灣優勢成長主動式ETF基金",
-      "marketPrice": 12,
+      "marketPrice": 12.0,
       "estimatedNav": 12.05,
       "officialPremiumPct": -0.42,
       "premiumPct": -0.4149,
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 12.03,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "1"
     },
     {
       "code": "00987B",
       "name": "野村10+澳洲公債",
       "marketPrice": 15.53,
-      "estimatedNav": 15.58,
-      "officialPremiumPct": -0.35,
-      "premiumPct": -0.3209,
+      "estimatedNav": 15.57,
+      "officialPremiumPct": -0.26,
+      "premiumPct": -0.2569,
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 15.5,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "2"
     },
     {
@@ -4637,12 +4637,12 @@
       "name": "主動統一美債量化",
       "marketPrice": 10.04,
       "estimatedNav": 10.01,
-      "officialPremiumPct": 0.2,
+      "officialPremiumPct": 0.3,
       "premiumPct": 0.2997,
       "issuerUrl": "https://www.ezmoney.com.tw/ETF/Transaction/RiskDisclosure?actionName=Estimate",
       "previousNav": 10.02,
       "recordDate": "20261208",
-      "recordTime": "16:02:56",
+      "recordTime": "16:59:56",
       "status": "3"
     },
     {
@@ -4655,7 +4655,7 @@
       "issuerUrl": "https://www.ezmoney.com.tw/ETF/Transaction/RiskDisclosure?actionName=Estimate",
       "previousNav": 12.67,
       "recordDate": "20261208",
-      "recordTime": "16:02:52",
+      "recordTime": "16:59:53",
       "status": "4"
     },
     {
@@ -4668,20 +4668,20 @@
       "issuerUrl": "https://www.esunam.com/ETF/trad-info",
       "previousNav": 18.79,
       "recordDate": "20261208",
-      "recordTime": "16:03:17",
+      "recordTime": "16:59:49",
       "status": "3"
     },
     {
       "code": "00989A",
       "name": "主動摩根美國科技",
       "marketPrice": 15.39,
-      "estimatedNav": 15.33,
-      "officialPremiumPct": 0.36,
-      "premiumPct": 0.3914,
+      "estimatedNav": 15.34,
+      "officialPremiumPct": 0.34,
+      "premiumPct": 0.3259,
       "issuerUrl": "https://am.jpmorgan.com/tw/zh/asset-management/twetf/funds/inav/",
       "previousNav": 15.23,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
@@ -4694,7 +4694,7 @@
       "issuerUrl": "https://www.tsit.com.tw/ETF/Home/EstimateTerms",
       "previousNav": 9.84,
       "recordDate": "20261208",
-      "recordTime": "16:03:16",
+      "recordTime": "16:59:46",
       "status": "3"
     },
     {
@@ -4707,7 +4707,7 @@
       "issuerUrl": "https://www.yuantaetfs.com/tradeInfo/INav",
       "previousNav": 12.45,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:00:00",
       "status": "4"
     },
     {
@@ -4720,7 +4720,7 @@
       "issuerUrl": "https://www.cathaysite.com.tw/ETF/estimate",
       "previousNav": 9.8156,
       "recordDate": "20261208",
-      "recordTime": "16:01:46",
+      "recordTime": "16:59:48",
       "status": "3"
     },
     {
@@ -4733,20 +4733,20 @@
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 12.28,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "1"
     },
     {
       "code": "00991B",
       "name": "貝萊德A級公司債",
       "marketPrice": 15.11,
-      "estimatedNav": 15.12,
-      "officialPremiumPct": -0.05,
-      "premiumPct": -0.0661,
+      "estimatedNav": 15.11,
+      "officialPremiumPct": 0.01,
+      "premiumPct": 0.0,
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 15.11,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:09:45",
       "status": "3"
     },
     {
@@ -4767,12 +4767,12 @@
       "name": "街口特選優息非投資等級債券ETF證券投資信託基金",
       "marketPrice": 9.88,
       "estimatedNav": 9.92,
-      "officialPremiumPct": -0.44,
+      "officialPremiumPct": -0.45,
       "premiumPct": -0.4032,
       "issuerUrl": "https://www.jkoam.com/etf/predict",
       "previousNav": 9.92,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "17:01:15",
       "status": "3"
     },
     {
@@ -4785,7 +4785,7 @@
       "issuerUrl": "https://etf.allianzgi.com.tw/instant-estimated",
       "previousNav": 9.53,
       "recordDate": "20261208",
-      "recordTime": "16:03:15",
+      "recordTime": "16:59:45",
       "status": "1"
     },
     {
@@ -4798,7 +4798,7 @@
       "issuerUrl": "https://www.fsitc.com.tw/ETFList.aspx#TabLinkdivEditTab1",
       "previousNav": 12.06,
       "recordDate": "20261208",
-      "recordTime": "16:03:23",
+      "recordTime": "17:01:00",
       "status": "1"
     },
     {
@@ -4824,7 +4824,7 @@
       "issuerUrl": "https://www.megafunds.com.tw/MEGA/etf/trade_estimate_terms.aspx",
       "previousNav": 9.58,
       "recordDate": "20261208",
-      "recordTime": "16:03:03",
+      "recordTime": "16:59:48",
       "status": "1"
     },
     {
@@ -4837,20 +4837,20 @@
       "issuerUrl": "https://www.capitalfund.com.tw/etf/transaction/networth",
       "previousNav": 8.78,
       "recordDate": "20261208",
-      "recordTime": "16:03:00",
+      "recordTime": "17:00:00",
       "status": "3"
     },
     {
       "code": "00998A",
       "name": "主動復華金融股息",
       "marketPrice": 16.03,
-      "estimatedNav": 15.99,
-      "officialPremiumPct": 0.25,
-      "premiumPct": 0.2502,
+      "estimatedNav": 16.04,
+      "officialPremiumPct": -0.06,
+      "premiumPct": -0.0623,
       "issuerUrl": "https://www.fhtrust.com.tw/ETF/etf_data_value",
       "previousNav": 15.94,
       "recordDate": "20261208",
-      "recordTime": "16:02:45",
+      "recordTime": "16:59:59",
       "status": "3"
     },
     {
@@ -4863,7 +4863,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 8.38,
       "recordDate": "20261208",
-      "recordTime": "16:03:06",
+      "recordTime": "17:09:36",
       "status": "1"
     }
   ]
