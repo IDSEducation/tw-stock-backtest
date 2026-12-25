@@ -1,7 +1,7 @@
 {
   "source": "https://mis.twse.com.tw/stock/data/all_etf.txt",
   "sourcePage": "https://mis.twse.com.tw/stock/etf_nav.jsp?ex=tse",
-  "fetchedAt": "2026-12-25T07:31:46+00:00",
+  "fetchedAt": "2026-12-25T13:01:45+00:00",
   "count": 367,
   "items": [
     {
@@ -118,7 +118,7 @@
       "issuerUrl": "https://www.fsitc.com.tw/ETFList.aspx#TabLinkdivEditTab1",
       "previousNav": 6.83,
       "recordDate": "20261225",
-      "recordTime": "15:31:23",
+      "recordTime": "17:01:00",
       "status": "1"
     },
     {
@@ -235,7 +235,7 @@
       "issuerUrl": "https://www.schroders.com/zh-tw/tw/individual/fund-centre/etf/?language=zh-tw&location=tw&channel=etf&clientId=schdr&clientVersion=v1&r=%2Ffund%2Fsearch%2Ffilter%2F&tabIndex=2&pageIndex=0&searchText=",
       "previousNav": 8.9,
       "recordDate": "20261225",
-      "recordTime": "15:31:34",
+      "recordTime": "17:09:52",
       "status": "1"
     },
     {
@@ -1639,7 +1639,7 @@
       "issuerUrl": "https://www.fsitc.com.tw/ETFList.aspx#TabLinkdivEditTab1",
       "previousNav": 48.65,
       "recordDate": "20261225",
-      "recordTime": "15:31:23",
+      "recordTime": "17:01:00",
       "status": "1"
     },
     {
@@ -2315,7 +2315,7 @@
       "issuerUrl": "https://www.fsitc.com.tw/ETFList.aspx#TabLinkdivEditTab1",
       "previousNav": 33.58,
       "recordDate": "20261225",
-      "recordTime": "15:31:23",
+      "recordTime": "17:01:00",
       "status": "3"
     },
     {
@@ -2328,7 +2328,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20261225",
-      "recordTime": "15:31:08",
+      "recordTime": "16:27:47",
       "status": "3"
     },
     {
@@ -2497,7 +2497,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20261225",
-      "recordTime": "15:31:08",
+      "recordTime": "16:27:47",
       "status": "3"
     },
     {
@@ -2510,7 +2510,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20261225",
-      "recordTime": "15:31:09",
+      "recordTime": "16:27:47",
       "status": "3"
     },
     {
@@ -2523,7 +2523,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20261225",
-      "recordTime": "15:31:09",
+      "recordTime": "16:27:47",
       "status": "3"
     },
     {
@@ -2751,26 +2751,26 @@
       "code": "00886",
       "name": "永豐美國科技",
       "marketPrice": 49.39,
-      "estimatedNav": 49.5,
-      "officialPremiumPct": -0.22,
-      "premiumPct": -0.2222,
+      "estimatedNav": 49.49,
+      "officialPremiumPct": -0.2,
+      "premiumPct": -0.2021,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20261225",
-      "recordTime": "15:31:09",
+      "recordTime": "16:27:47",
       "status": "3"
     },
     {
       "code": "00887",
       "name": "永豐中國科技50大",
       "marketPrice": 12.22,
-      "estimatedNav": 11.97,
-      "officialPremiumPct": 2.09,
-      "premiumPct": 2.0886,
+      "estimatedNav": 11.98,
+      "officialPremiumPct": 2.0,
+      "premiumPct": 2.0033,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20261225",
-      "recordTime": "15:31:09",
+      "recordTime": "16:27:47",
       "status": "2"
     },
     {
@@ -3043,7 +3043,7 @@
       "issuerUrl": "https://www.fsitc.com.tw/ETFList.aspx#TabLinkdivEditTab1",
       "previousNav": 51.49,
       "recordDate": "20261225",
-      "recordTime": "15:31:23",
+      "recordTime": "17:01:00",
       "status": "4"
     },
     {
@@ -3563,7 +3563,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20261225",
-      "recordTime": "15:31:10",
+      "recordTime": "16:27:47",
       "status": "3"
     },
     {
@@ -4083,7 +4083,7 @@
       "issuerUrl": "https://www.fsitc.com.tw/ETFList.aspx#TabLinkdivEditTab1",
       "previousNav": 8.94,
       "recordDate": "20261225",
-      "recordTime": "15:31:23",
+      "recordTime": "17:01:00",
       "status": "3"
     },
     {
@@ -4707,7 +4707,7 @@
       "issuerUrl": "https://www.fsitc.com.tw/ETFList.aspx#TabLinkdivEditTab1",
       "previousNav": 10.93,
       "recordDate": "20261225",
-      "recordTime": "15:31:23",
+      "recordTime": "17:01:00",
       "status": "1"
     },
     {
