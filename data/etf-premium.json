@@ -1,7 +1,7 @@
 {
   "source": "https://mis.twse.com.tw/stock/data/all_etf.txt",
   "sourcePage": "https://mis.twse.com.tw/stock/etf_nav.jsp?ex=tse",
-  "fetchedAt": "2026-12-31T13:52:53+00:00",
+  "fetchedAt": "2027-01-01T07:59:31+00:00",
   "count": 376,
   "items": [
     {
@@ -60,13 +60,13 @@
       "code": "00404A",
       "name": "主動聯博動能50",
       "marketPrice": 7.55,
-      "estimatedNav": 7.5745,
+      "estimatedNav": 7.5741,
       "officialPremiumPct": -0.32,
-      "premiumPct": -0.3235,
+      "premiumPct": -0.3182,
       "issuerUrl": "https://www.abfunds.com.tw/zh-tw/etfs/inav.html",
-      "previousNav": 7.6,
+      "previousNav": 7.57,
       "recordDate": "20261231",
-      "recordTime": "16:59:38",
+      "recordTime": "16:59:53",
       "status": "1"
     },
     {
@@ -143,8 +143,8 @@
       "premiumPct": -0.4206,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": 9.51,
-      "recordDate": "20261231",
-      "recordTime": "13:59:47",
+      "recordDate": "20270101",
+      "recordTime": "13:59:54",
       "status": "1"
     },
     {
@@ -234,8 +234,8 @@
       "premiumPct": -0.3119,
       "issuerUrl": "https://www.schroders.com/zh-tw/tw/individual/fund-centre/etf/?language=zh-tw&location=tw&channel=etf&clientId=schdr&clientVersion=v1&r=%2Ffund%2Fsearch%2Ffilter%2F&tabIndex=2&pageIndex=0&searchText=",
       "previousNav": 9.64,
-      "recordDate": "20261231",
-      "recordTime": "17:09:53",
+      "recordDate": "20270101",
+      "recordTime": "15:59:01",
       "status": "1"
     },
     {
@@ -248,7 +248,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 9.79,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "2"
     },
     {
@@ -281,26 +281,26 @@
       "code": "00423A",
       "name": "主動聯博全球高息",
       "marketPrice": 10.07,
-      "estimatedNav": 10.0497,
+      "estimatedNav": 10.0495,
       "officialPremiumPct": 0.2,
-      "premiumPct": 0.202,
+      "premiumPct": 0.204,
       "issuerUrl": "https://www.abfunds.com.tw/zh-tw/etfs/inav.html",
       "previousNav": 10.09,
       "recordDate": "20261231",
-      "recordTime": "16:59:37",
+      "recordTime": "16:59:52",
       "status": "4"
     },
     {
       "code": "00425A",
       "name": "主動聯博未來龍頭",
       "marketPrice": 10.48,
-      "estimatedNav": 10.4679,
-      "officialPremiumPct": 0.12,
-      "premiumPct": 0.1156,
+      "estimatedNav": 10.468,
+      "officialPremiumPct": 0.11,
+      "premiumPct": 0.1146,
       "issuerUrl": "https://www.abfunds.com.tw/zh-tw/etfs/inav.html",
       "previousNav": 10.48,
       "recordDate": "20261231",
-      "recordTime": "16:59:38",
+      "recordTime": "16:59:53",
       "status": "4"
     },
     {
@@ -441,9 +441,9 @@
       "officialPremiumPct": -0.03,
       "premiumPct": -0.0307,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 196.42,
-      "recordDate": "20261231",
-      "recordTime": "13:59:45",
+      "previousNav": 195.41,
+      "recordDate": "20270101",
+      "recordTime": "13:59:53",
       "status": "1"
     },
     {
@@ -2335,13 +2335,13 @@
       "code": "00836B",
       "name": "永豐10年A公司債",
       "marketPrice": 27.63,
-      "estimatedNav": 27.75,
-      "officialPremiumPct": -0.43,
-      "premiumPct": -0.4324,
+      "estimatedNav": 27.33,
+      "officialPremiumPct": 1.1,
+      "premiumPct": 1.0977,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 27.74,
-      "recordDate": "20261231",
-      "recordTime": "16:28:07",
+      "previousNav": null,
+      "recordDate": "20270101",
+      "recordTime": "15:58:40",
       "status": "3"
     },
     {
@@ -2504,39 +2504,39 @@
       "code": "00856B",
       "name": "永豐1-3年美公債",
       "marketPrice": 38.81,
-      "estimatedNav": 38.98,
-      "officialPremiumPct": -0.44,
-      "premiumPct": -0.4361,
+      "estimatedNav": 38.89,
+      "officialPremiumPct": -0.21,
+      "premiumPct": -0.2057,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 38.97,
-      "recordDate": "20261231",
-      "recordTime": "16:28:07",
+      "previousNav": null,
+      "recordDate": "20270101",
+      "recordTime": "15:58:40",
       "status": "3"
     },
     {
       "code": "00857B",
       "name": "永豐20年美公債",
       "marketPrice": 22.34,
-      "estimatedNav": 22.51,
-      "officialPremiumPct": -0.76,
-      "premiumPct": -0.7552,
+      "estimatedNav": 22.14,
+      "officialPremiumPct": 0.9,
+      "premiumPct": 0.9033,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 22.5,
-      "recordDate": "20261231",
-      "recordTime": "16:28:07",
+      "previousNav": null,
+      "recordDate": "20270101",
+      "recordTime": "15:58:40",
       "status": "3"
     },
     {
       "code": "00858",
       "name": "永豐美國500大",
       "marketPrice": 35.58,
-      "estimatedNav": 35.5,
-      "officialPremiumPct": 0.23,
-      "premiumPct": 0.2254,
+      "estimatedNav": 35.22,
+      "officialPremiumPct": 1.02,
+      "premiumPct": 1.0221,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 35.49,
-      "recordDate": "20261231",
-      "recordTime": "16:28:07",
+      "previousNav": null,
+      "recordDate": "20270101",
+      "recordTime": "15:58:40",
       "status": "3"
     },
     {
@@ -2764,26 +2764,26 @@
       "code": "00886",
       "name": "永豐美國科技",
       "marketPrice": 48.9,
-      "estimatedNav": 49.2,
-      "officialPremiumPct": -0.61,
-      "premiumPct": -0.6098,
+      "estimatedNav": 48.69,
+      "officialPremiumPct": 0.43,
+      "premiumPct": 0.4313,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 49.19,
-      "recordDate": "20261231",
-      "recordTime": "16:28:07",
+      "previousNav": null,
+      "recordDate": "20270101",
+      "recordTime": "15:58:40",
       "status": "3"
     },
     {
       "code": "00887",
       "name": "永豐中國科技50大",
       "marketPrice": 12.15,
-      "estimatedNav": 12.25,
-      "officialPremiumPct": -0.82,
-      "premiumPct": -0.8163,
+      "estimatedNav": 12.26,
+      "officialPremiumPct": -0.9,
+      "premiumPct": -0.8972,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 12.13,
-      "recordDate": "20261231",
-      "recordTime": "16:28:07",
+      "previousNav": null,
+      "recordDate": "20270101",
+      "recordTime": "15:58:40",
       "status": "2"
     },
     {
@@ -2794,9 +2794,9 @@
       "officialPremiumPct": 0.31,
       "premiumPct": 0.3089,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 26.07,
-      "recordDate": "20261231",
-      "recordTime": "13:59:46",
+      "previousNav": 25.9,
+      "recordDate": "20270101",
+      "recordTime": "13:59:53",
       "status": "1"
     },
     {
@@ -2924,7 +2924,7 @@
       "officialPremiumPct": -0.09,
       "premiumPct": -0.0926,
       "issuerUrl": "https://www.ftft.com.tw/etf/estimate",
-      "previousNav": 21.66,
+      "previousNav": null,
       "recordDate": "20261231",
       "recordTime": "16:59:46",
       "status": "3"
@@ -2950,9 +2950,9 @@
       "officialPremiumPct": -0.34,
       "premiumPct": -0.3421,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 29.29,
-      "recordDate": "20261231",
-      "recordTime": "13:59:46",
+      "previousNav": 29.23,
+      "recordDate": "20270101",
+      "recordTime": "13:59:53",
       "status": "1"
     },
     {
@@ -3002,7 +3002,7 @@
       "officialPremiumPct": -0.1,
       "premiumPct": -0.0957,
       "issuerUrl": "https://www.ftft.com.tw/etf/estimate",
-      "previousNav": 21.01,
+      "previousNav": 20.89,
       "recordDate": "20261231",
       "recordTime": "16:59:46",
       "status": "1"
@@ -3015,9 +3015,9 @@
       "officialPremiumPct": -0.74,
       "premiumPct": -0.7444,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 16.07,
-      "recordDate": "20261231",
-      "recordTime": "13:59:46",
+      "previousNav": 16.12,
+      "recordDate": "20270101",
+      "recordTime": "13:59:54",
       "status": "1"
     },
     {
@@ -3288,9 +3288,9 @@
       "officialPremiumPct": -0.64,
       "premiumPct": -0.6378,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 21.84,
-      "recordDate": "20261231",
-      "recordTime": "13:59:46",
+      "previousNav": 21.95,
+      "recordDate": "20270101",
+      "recordTime": "13:59:54",
       "status": "1"
     },
     {
@@ -3355,7 +3355,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 44.63,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "1"
     },
     {
@@ -3472,7 +3472,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 18.69,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "1"
     },
     {
@@ -3648,13 +3648,13 @@
       "code": "00958B",
       "name": "永豐ESG銀行債15+",
       "marketPrice": 8.94,
-      "estimatedNav": 8.98,
-      "officialPremiumPct": -0.45,
-      "premiumPct": -0.4454,
+      "estimatedNav": 8.86,
+      "officialPremiumPct": 0.9,
+      "premiumPct": 0.9029,
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
-      "previousNav": 8.98,
-      "recordDate": "20261231",
-      "recordTime": "16:28:07",
+      "previousNav": null,
+      "recordDate": "20270101",
+      "recordTime": "15:58:40",
       "status": "3"
     },
     {
@@ -3680,7 +3680,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 23.48,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "4"
     },
     {
@@ -3691,7 +3691,7 @@
       "officialPremiumPct": -0.24,
       "premiumPct": -0.2414,
       "issuerUrl": "https://www.ftft.com.tw/etf/estimate",
-      "previousNav": 12.46,
+      "previousNav": 12.43,
       "recordDate": "20261231",
       "recordTime": "16:59:46",
       "status": "1"
@@ -3823,7 +3823,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 16.21,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "3"
     },
     {
@@ -3836,7 +3836,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 22.79,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "2"
     },
     {
@@ -3901,7 +3901,7 @@
       "issuerUrl": "https://www.usitc.com.tw/CustCenter/InstantNav_Preview",
       "previousNav": 18.77,
       "recordDate": "20261231",
-      "recordTime": "16:53:15",
+      "recordTime": "17:00:05",
       "status": "1"
     },
     {
@@ -3979,7 +3979,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 16.98,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "1"
     },
     {
@@ -4057,7 +4057,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 12.82,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "2"
     },
     {
@@ -4070,7 +4070,7 @@
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 10.99,
       "recordDate": "20261231",
-      "recordTime": "17:09:45",
+      "recordTime": "17:10:00",
       "status": "3"
     },
     {
@@ -4226,7 +4226,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 11.07,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "4"
     },
     {
@@ -4272,13 +4272,13 @@
       "code": "009825",
       "name": "聯邦美國金融創新ETF證券投資信託基金",
       "marketPrice": 8.89,
-      "estimatedNav": 8.97,
-      "officialPremiumPct": -0.89,
-      "premiumPct": -0.8919,
+      "estimatedNav": 8.98,
+      "officialPremiumPct": -1.0,
+      "premiumPct": -1.0022,
       "issuerUrl": "https://www.usitc.com.tw/CustCenter/InstantNav_Preview",
       "previousNav": 8.99,
       "recordDate": "20261231",
-      "recordTime": "16:53:15",
+      "recordTime": "17:00:05",
       "status": "3"
     },
     {
@@ -4291,7 +4291,7 @@
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 9.84,
       "recordDate": "20261231",
-      "recordTime": "17:09:45",
+      "recordTime": "17:10:00",
       "status": "4"
     },
     {
@@ -4354,7 +4354,7 @@
       "officialPremiumPct": -1.34,
       "premiumPct": -1.3641,
       "issuerUrl": "https://www.ftft.com.tw/etf/estimate",
-      "previousNav": 9.53,
+      "previousNav": null,
       "recordDate": "20261231",
       "recordTime": "16:59:46",
       "status": "3"
@@ -4406,7 +4406,7 @@
       "officialPremiumPct": -0.44,
       "premiumPct": -0.4449,
       "issuerUrl": "https://www.ftft.com.tw/etf/estimate",
-      "previousNav": 9.0,
+      "previousNav": null,
       "recordDate": "20261231",
       "recordTime": "16:59:46",
       "status": "3"
@@ -4434,7 +4434,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 10.09,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "2"
     },
     {
@@ -4447,7 +4447,7 @@
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 14.5,
       "recordDate": "20261231",
-      "recordTime": "17:09:45",
+      "recordTime": "17:10:00",
       "status": "4"
     },
     {
@@ -4460,7 +4460,7 @@
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 15.08,
       "recordDate": "20261231",
-      "recordTime": "17:09:45",
+      "recordTime": "17:10:00",
       "status": "4"
     },
     {
@@ -4523,7 +4523,7 @@
       "officialPremiumPct": -0.25,
       "premiumPct": -0.2508,
       "issuerUrl": "https://etf.allianzgi.com.tw/instant-estimated",
-      "previousNav": 11.97,
+      "previousNav": 11.96,
       "recordDate": "20261231",
       "recordTime": "16:59:45",
       "status": "1"
@@ -4545,13 +4545,13 @@
       "code": "00984D",
       "name": "主動聯博全球非投",
       "marketPrice": 9.63,
-      "estimatedNav": 9.6022,
+      "estimatedNav": 9.6024,
       "officialPremiumPct": 0.29,
-      "premiumPct": 0.2895,
+      "premiumPct": 0.2874,
       "issuerUrl": "https://www.abfunds.com.tw/zh-tw/etfs/inav.html",
       "previousNav": 9.5874,
       "recordDate": "20261231",
-      "recordTime": "16:59:40",
+      "recordTime": "16:59:55",
       "status": "3"
     },
     {
@@ -4564,7 +4564,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 16.96,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "1"
     },
     {
@@ -4590,7 +4590,7 @@
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 9.83,
       "recordDate": "20261231",
-      "recordTime": "17:09:45",
+      "recordTime": "17:10:00",
       "status": "4"
     },
     {
@@ -4642,7 +4642,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 15.33,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "2"
     },
     {
@@ -4759,7 +4759,7 @@
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 15.0,
       "recordDate": "20261231",
-      "recordTime": "17:09:45",
+      "recordTime": "17:10:00",
       "status": "3"
     },
     {
@@ -4796,7 +4796,7 @@
       "officialPremiumPct": 0.0,
       "premiumPct": 0.0,
       "issuerUrl": "https://etf.allianzgi.com.tw/instant-estimated",
-      "previousNav": 8.94,
+      "previousNav": 8.91,
       "recordDate": "20261231",
       "recordTime": "16:59:45",
       "status": "1"
@@ -4811,7 +4811,7 @@
       "issuerUrl": "https://www.amundietf.com.tw/zh/individual/products/fixed-income/2035aaaaetf/tw00000993b5",
       "previousNav": 9.81,
       "recordDate": "20261231",
-      "recordTime": "17:09:45",
+      "recordTime": "17:10:00",
       "status": "3"
     },
     {
@@ -4889,7 +4889,7 @@
       "issuerUrl": "https://www.nomurafunds.com.tw/ETFWEB/inav",
       "previousNav": 8.16,
       "recordDate": "20261231",
-      "recordTime": "17:09:36",
+      "recordTime": "17:20:51",
       "status": "1"
     }
   ]
