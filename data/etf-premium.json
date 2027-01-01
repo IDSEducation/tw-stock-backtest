@@ -1,7 +1,7 @@
 {
   "source": "https://mis.twse.com.tw/stock/data/all_etf.txt",
   "sourcePage": "https://mis.twse.com.tw/stock/etf_nav.jsp?ex=tse",
-  "fetchedAt": "2027-01-01T07:59:31+00:00",
+  "fetchedAt": "2027-01-01T14:29:31+00:00",
   "count": 376,
   "items": [
     {
@@ -235,7 +235,7 @@
       "issuerUrl": "https://www.schroders.com/zh-tw/tw/individual/fund-centre/etf/?language=zh-tw&location=tw&channel=etf&clientId=schdr&clientVersion=v1&r=%2Ffund%2Fsearch%2Ffilter%2F&tabIndex=2&pageIndex=0&searchText=",
       "previousNav": 9.64,
       "recordDate": "20270101",
-      "recordTime": "15:59:01",
+      "recordTime": "17:09:53",
       "status": "1"
     },
     {
@@ -2341,7 +2341,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20270101",
-      "recordTime": "15:58:40",
+      "recordTime": "16:28:07",
       "status": "3"
     },
     {
@@ -2510,7 +2510,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20270101",
-      "recordTime": "15:58:40",
+      "recordTime": "16:28:07",
       "status": "3"
     },
     {
@@ -2523,7 +2523,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20270101",
-      "recordTime": "15:58:40",
+      "recordTime": "16:28:07",
       "status": "3"
     },
     {
@@ -2536,7 +2536,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20270101",
-      "recordTime": "15:58:40",
+      "recordTime": "16:28:07",
       "status": "3"
     },
     {
@@ -2770,7 +2770,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20270101",
-      "recordTime": "15:58:40",
+      "recordTime": "16:28:07",
       "status": "3"
     },
     {
@@ -2783,7 +2783,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20270101",
-      "recordTime": "15:58:40",
+      "recordTime": "16:28:07",
       "status": "2"
     },
     {
@@ -3654,7 +3654,7 @@
       "issuerUrl": "http://sitc.sinopac.com/SinopacEtfs/",
       "previousNav": null,
       "recordDate": "20270101",
-      "recordTime": "15:58:40",
+      "recordTime": "16:28:07",
       "status": "3"
     },
     {
@@ -4070,7 +4070,7 @@
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 10.99,
       "recordDate": "20261231",
-      "recordTime": "17:10:00",
+      "recordTime": "17:10:01",
       "status": "3"
     },
     {
@@ -4291,7 +4291,7 @@
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 9.84,
       "recordDate": "20261231",
-      "recordTime": "17:10:00",
+      "recordTime": "17:10:01",
       "status": "4"
     },
     {
@@ -4447,7 +4447,7 @@
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 14.5,
       "recordDate": "20261231",
-      "recordTime": "17:10:00",
+      "recordTime": "17:10:01",
       "status": "4"
     },
     {
@@ -4460,7 +4460,7 @@
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 15.08,
       "recordDate": "20261231",
-      "recordTime": "17:10:00",
+      "recordTime": "17:10:01",
       "status": "4"
     },
     {
@@ -4590,7 +4590,7 @@
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 9.83,
       "recordDate": "20261231",
-      "recordTime": "17:10:00",
+      "recordTime": "17:10:01",
       "status": "4"
     },
     {
@@ -4759,7 +4759,7 @@
       "issuerUrl": "https://www.blackrock.com/tw/ishares/inav",
       "previousNav": 15.0,
       "recordDate": "20261231",
-      "recordTime": "17:10:00",
+      "recordTime": "17:10:01",
       "status": "3"
     },
     {
@@ -4811,7 +4811,7 @@
       "issuerUrl": "https://www.amundietf.com.tw/zh/individual/products/fixed-income/2035aaaaetf/tw00000993b5",
       "previousNav": 9.81,
       "recordDate": "20261231",
-      "recordTime": "17:10:00",
+      "recordTime": "17:10:01",
       "status": "3"
     },
     {
